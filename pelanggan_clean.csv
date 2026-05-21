@@ -1,0 +1,805 @@
+customer_id,nama_pelanggan,jenis_kelamin,tanggal_lahir,no_hp,email,kota_domisili,tanggal_daftar,status_member,sumber_akuisisi
+CUST0001,Nina Sukma,laki-laki,1989-02-18,088834813676,ninasukma301@outlook.com,Kab. Klungkung,2026-06-16,platinum,tiktok
+CUST0002,Nanda Yudistira,laki-laki,1968-04-27,08486117574539,nandayudistira33@outlook.com,klungkung,2025-04-23,silver,tiktok
+CUST0003,Dwi Wijaya,laki-laki,1998-05-18,0814498251982,dwiwijaya882@gmail.com,Bangli,2023-08-17,gold,website
+CUST0004,Indra Pertiwi,laki-laki,1966-02-12,0889516915699,indrapertiwi900@outlook.com,Mataram,2023-09-28,regular,instagram
+CUST0005,,perempuan,1986-01-19,088026219547,aguspertiwi568@yahoo.com,Karangasem,2021-05-12,silver,instagram
+CUST0006,Agus Sukma,perempuan,1968-07-24,0829485098998,agussukma348@gmail.com,BANGLI,2021-07-21,non-member,instagram
+CUST0007,Budi Kusuma,laki-laki,1992-12-24,08304950580084,budikusuma803@instiki.ac.id,Denpasar,2022-08-08,regular,unknown
+CUST0008,Rina Kusuma,laki-laki,1981-07-05,080229883187,rinakusuma688@outlook.com,Mataram,2022-05-04,regular,google ads
+CUST0009,Rama Asana,perempuan,2000-03-09,0898042076275,ramaasana289@yahoo.com,Badung,2025-01-03,gold,google ads
+CUST0010,Bayu Yudistira,laki-laki,1988-01-12,08792171419746,bayuyudistira216@yahoo.com,Karangasem,2022-09-24,gold,google ads
+CUST0011,Tika Adnyana,perempuan,1987-05-27,0835683082590,tikaadnyana815@yahoo.com,Denpasar,2023-08-01,gold,instagram
+CUST0012,Kadek Utama,perempuan,1992-01-17,08873344214969,kadekutama948@yahoo.com,Mataram,2021-04-01,regular,referral
+CUST0013,Nina Kencana,perempuan,1993-11-07,08660923810967,ninakencana524@instiki.ac.id,Bangli,2023-06-24,platinum,instagram
+CUST0014,Komang Pratama,unknown,1971-07-08,0869598675858,komangpratama181@instiki.ac.id,Tabanan,2025-12-19,regular,walk-in
+CUST0015,Indra Pertiwi,laki-laki,1969-12-10,08124340837908,indrapertiwi241@outlook.com,Klungkung,2023-06-20,gold,referral
+CUST0016,Sinta Yudistira,unknown,1979-05-14,0899595604812,sintayudistira498@gmail.com,Bangli,2023-09-27,gold,instagram
+CUST0017,Nyoman Wijaya,perempuan,1987-04-21,081652671671,nyomanwijaya71@gmail.com,Bangli,2021-04-17,silver,unknown
+CUST0018,Bayu Utama,unknown,2002-12-27,08734353881968,bayuutama643@yahoo.com,Klungkung,2021-06-05,regular,unknown
+CUST0019,Indra Adnyana,unknown,1982-06-28,0834343225855,indraadnyana252@gmail.com,Mataram,2024-04-28,unknown,google ads
+CUST0020, Lina Adnyana  ,laki-laki,1979-07-23,08534327379617,linaadnyana250@outlook.com,Singaraja,2022-08-26,regular,google ads
+CUST0021, Putu Permana  ,perempuan,1973-05-02,088544109484,putupermana998@gmail.com,Kab. Klungkung,2023-12-30,gold,tiktok
+CUST0022,Made Putra,unknown,2003-10-08,08667922611004,madeputra795@instiki.ac.id,Klungkung,2024-05-26,platinum,referral
+CUST0023,Made Putra,perempuan,2002-11-26,080137521669,madeputra957@yahoo.com,Singaraja,2024-07-04,silver,unknown
+CUST0024, Gede Santika  ,perempuan,2001-10-01,0815640336836,gedesantika784@outlook.com,Bangli,2022-04-14,regular,ig ads
+CUST0025,Rina Saputra,laki-laki,1965-11-28,0872594619621,rinasaputra556@instiki.ac.id,Klungkung,2023-11-20,silver,walk-in
+CUST0026,Agus Saputra,perempuan,1983-09-23,089588274958,agussaputra280@instiki.ac.id,Badung,2026-03-26,unknown,tiktok
+CUST0027,Sari Santika,laki-laki,1985-04-23,0836894055884,sarisantika245@instiki.ac.id,Singaraja,2023-07-22,gold,instagram
+CUST0028,Made Adnyana,perempuan,1990-11-03,0880069974068,madeadnyana873@outlook.com,Gianyar,2024-06-30,regular,instagram
+CUST0029,Wayan Permana,unknown,1991-10-22,0891422089614,wayanpermana812@yahoo.com,Denpasar,2023-12-24,non-member,referral
+CUST0030,Dewa Utama,laki-laki,2001-06-19,089789728212,unknown,Klungkung,2023-02-21,gold,google ads
+CUST0031,WAYAN SURYANI,laki-laki,1970-05-11,08982848731919,wayansuryani766@instiki.ac.id,Denpasar,2021-09-27,non-member,google ads
+CUST0032,Adi Kusuma,laki-laki,1981-10-13,0892089341934,adikusuma843@outlook.com,bangli,2024-10-09,unknown,website
+CUST0033,Eka Kencana,perempuan,2006-02-27,088065933118,ekakencana502@instiki.ac.id,Mataram,2023-04-30,regular,instagram
+CUST0034,Komang Kencana,laki-laki,1978-10-07,085718137502,komangkencana833@yahoo.com,TABANAN,2024-02-10,silver,ig ads
+CUST0035,Rudi Kencana,laki-laki,2004-01-24,0864900602653,rudikencana803@outlook.com,Karangasem,2026-04-21,unknown,google ads
+CUST0036,Nina Saputra,laki-laki,2000-12-28,08046319080078,ninasaputra221@instiki.ac.id,Badung,2025-04-24,gold,google ads
+CUST0037,Tika Sukma,laki-laki,1971-10-17,087588986609,tikasukma218@yahoo.com,Bangli,2022-12-22,gold,referral
+CUST0038,Nanda Santika,laki-laki,2001-11-13,0841339581700,nandasantika72@yahoo.com,Klungkung,2021-10-21,unknown,instagram
+CUST0039,Kadek Permana,laki-laki,2002-08-17,087214415256,unknown,Mataram,2024-10-21,regular,instagram
+CUST0040,Tika Santika,laki-laki,2005-07-10,0808255333315,,Badung ,2024-12-24,gold,website
+CUST0041,Putu Saputra,laki-laki,1974-11-03,08693934467530,putusaputra182@instiki.ac.id,Gianyar,2024-05-18,regular,google ads
+CUST0042,Dwi Wirawan,perempuan,1967-08-26,0890607956393,dwiwirawan586@yahoo.com,Badung,2024-02-10,regular,website
+CUST0043,Sinta Utama,perempuan,2003-03-11,08705631799906,sintautama84@yahoo.com,Badung,2024-09-06,platinum,website
+CUST0044,Dewa Putra,laki-laki,1971-09-25,081669703796,dewaputra553@gmail.com,Singaraja,2022-08-29,platinum,google ads
+CUST0045,Rama Dewi,unknown,1994-05-25,086851882729,ramadewi392@instiki.ac.id,Kota Singaraja,2023-06-22,unknown,website
+CUST0046,Ayu Utama,unknown,1988-04-01,+62861740028575,ayuutama327@gmail.com,Bangli,2021-06-17,regular,walk-in
+CUST0047,Made Saputra,laki-laki,1966-11-17,0816539575080,madesaputra589@yahoo.com,Singaraja,2024-01-03,regular,website
+CUST0048,Putu Saputra,unknown,1973-01-12,0868074201095,putusaputra560@outlook.com,Karangasem,2022-11-12,regular,instagram
+CUST0049,Wayan Permana,perempuan,1986-05-04,084495870685,wayanpermana819@outlook.com,Tabanan,2024-09-04,regular,ig ads
+CUST0050,Ketut Suryani,laki-laki,1987-10-14,089167007335,ketutsuryani282@gmail.com,Bangli,2025-11-17,gold,website
+CUST0051,Bayu Asana,laki-laki,1982-04-04,089294184840,bayuasana27@yahoo.com,Badung,2024-08-23,gold,website
+CUST0052,Sinta Mahendra,perempuan,2005-03-26,0853856039757,sintamahendra371@yahoo.com,Mataram,2024-12-28,silver,ig ads
+CUST0053,Sari Asana,laki-laki,2002-03-25,0813739882651,sariasana990@yahoo.com,Mataram,2024-08-03,gold,unknown
+CUST0054,Ketut Wirawan,unknown,2001-01-27,08464629486200,ketutwirawan885@gmail.com,Gianyar,2025-09-22,platinum,website
+CUST0055,Tika Santika,laki-laki,1990-03-25,082362813537,tikasantika380@gmail.com,Karangasem,2026-06-21,unknown,referral
+CUST0056,Budi Pertiwi,perempuan,1987-01-02,084877345150,budipertiwi289@instiki.ac.id,Badung,2024-04-09,regular,unknown
+CUST0057,Komang Saputra,laki-laki,2000-06-25,0851819336855,komangsaputra148@yahoo.com,Badung,2022-11-26,regular,ig ads
+CUST0058,Rina Saputra,unknown,2005-01-20,085166816091,rinasaputra486@outlook.com,karangasem,2025-06-20,non-member,walk-in
+CUST0059,Tika Sukma,laki-laki,1985-11-16,08682492299776,tikasukma539@instiki.ac.id,Singaraja,2024-02-23,regular,referral
+CUST0060,Budi Utama,laki-laki,1974-05-02,08252172092213,budiutama295@gmail.com,Mataram,2025-07-06,gold,instagram
+CUST0061,Eka Adnyana,laki-laki,1983-06-10,089181993499,ekaadnyana662@gmail.com,Gianyar,2026-05-29,regular,referral
+CUST0062,Nanda Santika,laki-laki,1998-08-05,0870326166443,nandasantika872@instiki.ac.id,Badung,2024-01-18,unknown,website
+CUST0063,Nyoman Utama,perempuan,1986-05-19,0869876693294,nyomanutama741@gmail.com,Denpasar,2026-05-08,gold,instagram
+CUST0064,Indra Yudistira,laki-laki,1980-11-25,+628925184674840,indrayudistira611@gmail.com,Singaraja,2025-04-10,unknown,referral
+CUST0065,Nyoman Pratama,perempuan,1992-06-23,08964938936656,nyomanpratama66@gmail.com,Bangli,2021-04-03,non-member,google ads
+CUST0066,Maya Pratama,laki-laki,1999-07-18,080669820546,mayapratama389@yahoo.com,Tabanan,2023-08-07,regular,instagram
+CUST0067,Dewa Sukma,perempuan,2001-06-19,0809896449967,dewasukma613@outlook.com,Mataram,2022-04-25,gold,referral
+CUST0068,Dian Putra,perempuan,1974-08-02,0869807126681,dianputra576@instiki.ac.id,Mataram,2024-12-20,platinum,ig ads
+CUST0069,Wayan Pratama,perempuan,1972-12-25,0835325409489,wayanpratama491@yahoo.com,Karangasem,2025-02-27,platinum,tiktok
+CUST0070,Nanda Kencana,perempuan,1977-06-08,0896417174956,nandakencana389@yahoo.com,Mataram,2021-11-09,silver,instagram
+CUST0071,,laki-laki,1997-08-12, 08752564919526 ,,Bangli,2022-03-24,silver,website
+CUST0072,Bayu Putra,laki-laki,1970-11-28,08144758050288,bayuputra666@gmail.com,Singaraja,2024-01-11,regular,google ads
+CUST0073,KETUT SANTIKA,perempuan,1990-02-10,08197590483793,ketutsantika167@yahoo.com,Denpasar,2021-10-23,unknown,ig ads
+CUST0074,Budi Wibawa,perempuan,1970-10-10,087310332114,budiwibawa818@yahoo.com,Mataram,2023-02-18,regular,google ads
+CUST0075,Dwi Wirawan,perempuan,1983-07-13,0812211227397,dwiwirawan798@gmail.com,Badung,2021-01-26,unknown,google ads
+CUST0076,Budi Santika,perempuan,1986-08-11,0892645238315,budisantika441@yahoo.com,Denpasar,2025-11-01,regular,ig ads
+CUST0077,Agus Mahendra,perempuan,1991-11-16,0894459657385,agusmahendra143@outlook.com,Tabanan,2025-10-03,gold,tiktok
+CUST0078,Bayu Utama,laki-laki,1992-02-01,0834661942908,bayuutama101@outlook.com,Denpasar,2025-06-19,gold,ig ads
+CUST0079,Dian Permana,unknown,1993-06-03,089755344761,dianpermana308@gmail.com,Mataram,2024-11-27,platinum,ig ads
+CUST0080,Adi Dewi,laki-laki,1969-10-04,08933313416895,adidewi819@yahoo.com,Bangli,2025-07-15,platinum,referral
+CUST0081,Citra Asana,perempuan,2001-07-14,084134030189,citraasana191@instiki.ac.id,Karangasem,2021-10-10,unknown,instagram
+CUST0082,Dian Lestari,perempuan,1979-05-02,0851178380759,dianlestari282@yahoo.com,Buleleng,2025-04-08,regular,ig ads
+CUST0083,Agus Saputra,perempuan,2002-12-12,08325372289609,agussaputra882@instiki.ac.id,Badung,2025-07-19,regular,tiktok
+CUST0084,Putu Asana,laki-laki,1990-08-05,084768445880,putuasana592@outlook.com,Gianyar,2025-04-09,gold,google ads
+CUST0085,Dewa Wibawa,laki-laki,1983-06-18,080741840926,dewawibawa592@yahoo.com,bangli,2022-10-24,regular,google ads
+CUST0086,Made Permana,laki-laki,1990-11-10,085403186420,madepermana744@yahoo.com,Klungkung,2021-04-17,gold,referral
+CUST0087,Lina Asana,perempuan,2006-03-15,080175393120,linaasana360@yahoo.com,Gianyar,2024-06-03,regular,instagram
+CUST0088,Dewa Pertiwi,perempuan,1983-11-02,+6289918536797,dewapertiwi803@yahoo.com,klungkung,2023-03-14,regular,instagram
+CUST0089,Indra Wibawa,perempuan,1999-09-20,0836860678004,indrawibawa157@outlook.com,Mataram,2024-08-04,regular,tiktok
+CUST0090,Citra Pratama,laki-laki,1998-12-09,083452964508,citrapratama171@outlook.com,GIANYAR,2023-12-08,silver,unknown
+CUST0091,PUTU PERTIWI,unknown,1980-01-16,08434720359189,putupertiwi373@instiki.ac.id,Badung,2021-01-26,regular,referral
+CUST0092,Agus Pratama,unknown,1984-12-20,08720423889068,aguspratama249@instiki.ac.id,Mataram,2025-05-26,platinum,instagram
+CUST0093,Komang Kusuma,laki-laki,1998-07-23,085061289383,komangkusuma918@outlook.com,Denpasar,2026-01-12,platinum,tiktok
+CUST0094,Komang Saputra,unknown,1972-12-09,08608302356290,komangsaputra988@yahoo.com,Badung,2023-04-13,platinum,google ads
+CUST0095,Kadek Pratama,laki-laki,1973-04-27,080094198304,kadekpratama411@outlook.com,Gianyar ,2022-04-01,non-member,ig ads
+CUST0096,Ketut Permana,laki-laki,1993-03-02,0811856879735,ketutpermana629@yahoo.com,Bangli,2022-07-28,gold,instagram
+CUST0097,Rina Wirawan,perempuan,1982-01-26,08092873881586,rinawirawan484@outlook.com,Denpasar,2025-05-14,gold,unknown
+CUST0098,Sinta Mahendra,laki-laki,1979-10-08,0801711530765,sintamahendra21@,Singaraja,2021-04-26,gold,instagram
+CUST0099,Lina Santika,laki-laki,2004-06-08,08939906992591,linasantika682@yahoo.com,Singaraja,2024-11-21,gold,tiktok
+CUST0100,Maya Santika,perempuan,1969-06-09,0843514866108,mayasantika806@gmail.com,Badung,2022-05-27,silver,google ads
+CUST0101,Ketut Wijaya,perempuan,1986-10-20,080394595620,ketutwijaya915@instiki.ac.id,Bangli,2021-07-10,unknown,tiktok
+CUST0102,Eka Wijaya,laki-laki,1995-04-04,0848263331042,ekawijaya27@yahoo.com,Denpasar,2024-05-14,gold,google ads
+CUST0103,Nina Yudistira,perempuan,2000-01-27,0809759866171,ninayudistira397@instiki.ac.id,Karangasem,2022-04-11,platinum,tiktok
+CUST0104,Yoga Wibawa,laki-laki,2003-05-11,0890757115591,yogawibawa933@gmail.com,Badung,2021-10-30,gold,instagram
+CUST0105,Bayu Wirawan,laki-laki,1974-10-20,0808324608194,,Singaraja,2023-04-06,non-member,unknown
+CUST0106,Agus Dewi,perempuan,1998-06-27,08018824972856,agusdewi58@yahoo.com,Tabanan,2023-09-20,unknown,unknown
+CUST0107,Bayu Yudistira,perempuan,1981-12-27,088662407709,bayuyudistira706@gmail.com,Singaraja,2026-01-06,regular,walk-in
+CUST0108,Citra Kusuma,perempuan,1994-05-07,08123,citrakusuma478@outlook.com,Kab. Klungkung,2022-12-16,regular,unknown
+CUST0109,Yoga Asana,unknown,1981-07-13,086649331652,yogaasana398@gmail.com,Karangasem,2022-08-29,gold,website
+CUST0110,Sari Putra,laki-laki,1986-06-09,08085832081245,sariputra600@outlook.com,Tabanan,2025-06-03,gold,tiktok
+CUST0111,Rina Lestari,unknown,1982-04-25,08444405798750,rinalestari793@yahoo.com,Buleleng,2023-07-15,gold,referral
+CUST0112,Rudi Kencana,perempuan,1984-05-15,0871980292051,rudikencana746@outlook.com,Bangli,2021-04-04,non-member,referral
+CUST0113,Dwi Sukma,perempuan,1968-12-04,08636626181711,dwisukma427@instiki.ac.id,denpasar,2021-02-10,regular,google ads
+CUST0114,Citra Wibawa,unknown,1978-12-16,087079649208,citrawibawa339gmail.com,Karangasem,2023-10-14,gold,website
+CUST0115,KADEK SUKMA,perempuan,1975-06-12,0844864481179,kadeksukma916@instiki.ac.id,Badung,2024-08-18,unknown,unknown
+CUST0116,Dwi Utama,perempuan,1973-08-16,08577298566474,dwiutama116@instiki.ac.id,Gianyar,2025-11-02,gold,google ads
+CUST0117,Adi Lestari,laki-laki,1975-02-25,0842484841461,adilestari504@outlook.com,Denpasar,2023-10-13,regular,google ads
+CUST0118,Rama Pertiwi,unknown,1986-06-27,08340603675318,ramapertiwi56@yahoo.com,Klungkung,2023-07-24,non-member,google ads
+CUST0119,Dewa Saputra,perempuan,1977-12-11,08145098459157,dewasaputra111gmail.com,TABANAN,2023-07-26,gold,google ads
+CUST0120,Dwi Putra,perempuan,1983-08-26,08879626236969,dwiputra137@yahoo.com,Bangli,2026-06-11,gold,google ads
+CUST0121,Dian Kencana,perempuan,1999-05-28,089610725346,diankencana433@gmail.com,Mataram,2023-05-05,platinum,google ads
+CUST0122,Nina Mahendra,perempuan,1989-07-26,0889767567921,ninamahendra702@outlook.com,Mataram,2023-02-21,gold,google ads
+CUST0123,Eka Kusuma,unknown,1981-01-11,08375075957154,,Denpasar,2024-04-11,gold,website
+CUST0124,Indra Wirawan,laki-laki,2006-01-04,086399352983,indrawirawan685@outlook.com,Tabanan,2025-08-14,regular,referral
+CUST0125,Rina Pertiwi,perempuan,1999-09-01,082887480607,rinapertiwi642@gmail.com,Tabanan,2026-06-13,silver,unknown
+CUST0126,Eka Utama,unknown,1966-07-22,+6283526629380,ekautama122@gmail.com,Kab. Klungkung,2022-10-10,regular,tiktok
+CUST0127,Adi Yudistira,perempuan,1965-10-20,08811621650795,adiyudistira404@gmail.com,Karangasem,2021-03-27,regular,google ads
+CUST0128,Rina Permana,laki-laki,1983-10-03,085334022748,rinapermana922@yahoo.com,singaraja,2021-07-24,unknown,ig ads
+CUST0129,Dian Yudistira,perempuan,1982-03-18,088572028561,dianyudistira202@outlook.com,Klungkung,2021-06-17,regular,tiktok
+CUST0130, Made Utama  ,laki-laki,2004-11-06,08790722265739,madeutama776@yahoo.com,Mataram,2022-05-05,silver,google ads
+CUST0131,Maya Kusuma,perempuan,2006-07-12,0844651106213,mayakusuma602@gmail.com,Klungkung,2023-02-11,platinum,instagram
+CUST0132,Dian Adnyana,perempuan,1991-01-08,080219550762,dianadnyana45@yahoo.com,BADUNG,2024-08-18,unknown,ig ads
+CUST0133,Dwi Asana,perempuan,2004-11-17,-,dwiasana271@yahoo.com,bangli,2022-01-08,regular,instagram
+CUST0134,Tika Sukma,unknown,1995-07-12,0855207055328,tikasukma604@gmail.com,Karangasem,2026-04-06,non-member,unknown
+CUST0135,Eka Kencana,perempuan,1990-04-14,0873181279157,ekakencana566@instiki.ac.id,Mataram,2024-10-25,regular,tiktok
+CUST0136,Nina Wijaya,perempuan,1992-02-03,08629071408951,ninawijaya270@yahoo.com,Denpasar,2024-05-14,platinum,unknown
+CUST0137,Sari Putra,laki-laki,1982-07-12,+6285755382944,sariputra686@instiki.ac.id,Denpasar ,2021-06-27,silver,google ads
+CUST0138,Nina Pertiwi,unknown,2001-05-23,08450106962395,ninapertiwi454@instiki.ac.id,badung,2025-07-24,silver,instagram
+CUST0139,Made Yudistira,perempuan,1978-10-09,082261196667,madeyudistira188@yahoo.com,Karangasem,2022-12-26,gold,ig ads
+CUST0140,Dian Lestari,perempuan,1990-04-25,08361-9646-0253,dianlestari591@yahoo.com,Klungkung,2022-07-28,platinum,referral
+CUST0141,Sari Lestari,laki-laki,1988-06-28,000000,sarilestari411@outlook.com,Karangasem,2024-12-06,unknown,referral
+CUST0142,Budi Saputra,laki-laki,1981-08-27,0834366565923,budisaputra645@gmail.com,Denpasar,2025-07-25,unknown,google ads
+CUST0143,Agus Asana,perempuan,1986-07-21,08226248359410,agusasana628@instiki.ac.id,Klungkung,2026-03-17,silver,walk-in
+CUST0144,Kadek Wijaya,laki-laki,1966-07-17,0827415103984,kadekwijaya784@gmail.com,Badung,2021-04-21,unknown,tiktok
+CUST0145,Ketut Kencana,perempuan,2001-07-17,0841057125647,ketutkencana656@outlook.com,Mataram,2024-07-26,regular,unknown
+CUST0146,Sinta Permana,laki-laki,1990-04-06,08862784812662,sintapermana733@instiki.ac.id,Denpasar,2023-06-15,regular,tiktok
+CUST0147,Adi Lestari,laki-laki,1993-12-01,0894738907041,adilestari239@gmail.com,Mataram,2021-09-14,regular,google ads
+CUST0148,Budi Suryani,laki-laki,1901-01-01,08095261882163,budisuryani97@yahoo.com,Kab. Tabanan,2022-02-12,non-member,walk-in
+CUST0149,Citra Wirawan,perempuan,1975-08-03,08712977841631,citrawirawan703@outlook.com,Singaraja,2022-05-25,unknown,google ads
+CUST0150,Dewa Kencana,laki-laki,1994-05-28,0806310872765,dewakencana852@yahoo.com,Singaraja,2025-02-08,unknown,google ads
+CUST0151,Rina Wibawa,laki-laki,1969-01-27,08634650270969,rinawibawa961@yahoo.com,Klungkung,2023-12-08,regular,website
+CUST0152,Maya Permana,perempuan,1982-09-02,08231659557756,mayapermana752@gmail.com,Bangli,2024-06-17,silver,tiktok
+CUST0153,Budi Pertiwi,perempuan,1993-06-11,08253573490020,budipertiwi564@outlook.com,MATARAM,2024-05-13,platinum,website
+CUST0154,Nanda Yudistira,laki-laki,1974-02-02,0803977718659,nandayudistira472@outlook.com,Klungkung,2024-03-16,non-member,google ads
+CUST0155,Sari Wibawa,laki-laki,1979-12-21,+628536169975047,sariwibawa870@gmail.com,Karangasem,2025-11-17,regular,google ads
+CUST0156,Budi Pertiwi,laki-laki,1973-08-18,082246514313,budipertiwi203@instiki.ac.id,Badung,2025-04-10,gold,website
+CUST0157,Dwi Asana,laki-laki,1977-11-12,0806140252524,dwiasana160@gmail.com,Singaraja,2022-04-24,regular,instagram
+CUST0158,Ayu Kusuma,perempuan,2004-05-02,080862390385,ayukusuma477@gmail.com,mataram,2025-06-05,regular,instagram
+CUST0159,Wayan Santika,laki-laki,1987-11-12,,wayansantika364@outlook.com,Mataram,2021-02-07,non-member,referral
+CUST0160,Agus Yudistira,laki-laki,1999-11-26,086510571810,agusyudistira208@yahoo.com,Karangasem,2024-04-04,non-member,referral
+CUST0161,Komang Dewi,laki-laki,2004-10-09,0818461341249,komangdewi621@yahoo.com,Klungkung,2025-04-11,platinum,walk-in
+CUST0162,Ketut Suryani,perempuan,1994-04-14,08556701488259,ketutsuryani415@gmail.com,BADUNG,2022-10-28,regular,walk-in
+CUST0163,Rama Mahendra,perempuan,1992-05-20,08515853304888,ramamahendra942@gmail.com,BANGLI,2021-12-07,gold,google ads
+CUST0164,Lina Permana,laki-laki,1997-10-06,088174374611,linapermana388@,singaraja,2025-01-28,unknown,google ads
+CUST0165,Putu Dewi,laki-laki,1993-02-20,080160868290,putudewi615@gmail.com,Singaraja,2023-04-20,regular,unknown
+CUST0166,Ketut Suryani,unknown,1970-05-11,081834220595,ketutsuryani378@instiki.ac.id,mataram,2021-03-15,regular,instagram
+CUST0167,Nyoman Pertiwi,laki-laki,1973-10-19,080061879435,nyomanpertiwi509@instiki.ac.id,Karangasem,2026-03-14,regular,referral
+CUST0168,Wayan Pertiwi,unknown,1986-06-13,0876468537478,wayanpertiwi742@gmail.com,Klungkung,2021-08-22,gold,google ads
+CUST0169,Bayu Santika,laki-laki,1969-03-09,0811738720838,bayusantika861@gmail.com,Tabanan,2022-12-26,gold,google ads
+CUST0170,Indra Dewi,laki-laki,1995-09-05,088961747509,indradewi195@outlook.com,Denpasar,2021-02-21,silver,website
+CUST0171,Kadek Pertiwi,laki-laki,2001-05-21,08112065233172,kadekpertiwi914@yahoo.com,Denpasar,2021-02-16,gold,google ads
+CUST0172,Adi Adnyana,perempuan,1968-02-14,08331780975086,adiadnyana402@yahoo.com,Kabupaten Gianyar,2023-02-25,unknown,ig ads
+CUST0173,Komang Wirawan,perempuan,1986-06-15,0861187367544,komangwirawan500@gmail.com,Tabanan,2022-01-11,unknown,instagram
+CUST0174,Maya Kencana,perempuan,1986-09-23,08530434565836,mayakencana242@yahoo.com,tabanan,2024-03-07,regular,tiktok
+CUST0175,Sinta Mahendra,perempuan,1978-11-11,085658809905,sintamahendra307@outlook.com,Singaraja,2022-02-05,regular,instagram
+CUST0176,Lina Santika,unknown,1999-04-22,082810618691,linasantika178@instiki.ac.id,BANGLI,2023-06-11,non-member,unknown
+CUST0177,Eka Yudistira,laki-laki,1976-07-20,08395714617997,ekayudistira8@instiki.ac.id,Mataram,2022-04-08,silver,walk-in
+CUST0178,Yoga Yudistira,laki-laki,1986-09-25,0820977504109,yogayudistira12@instiki.ac.id,Badung,2021-04-19,regular,ig ads
+CUST0179,Made Kusuma,perempuan,1981-01-24,0872150995887,madekusuma115@yahoo.com,Mataram,2022-07-18,unknown,tiktok
+CUST0180,Ayu Kusuma,laki-laki,1994-07-16,0841809469609,ayukusuma309@instiki.ac.id,Karangasem,2021-12-10,non-member,unknown
+CUST0181,Rina Kusuma,perempuan,2002-07-15,083000456372,rinakusuma792@yahoo.com,Kab. Klungkung,2024-09-02,platinum,unknown
+CUST0182,Made Wirawan,laki-laki,2006-10-26,086924973107,madewirawan991@yahoo.com,Badung,2026-01-17,regular,referral
+CUST0183,Ketut Suryani,perempuan,,0871052481696,ketutsuryani661@instiki.ac.id,Klungkung,2022-02-15,non-member,unknown
+CUST0184,Dian Wibawa,perempuan,1969-09-08,0833096383872,dianwibawa4@instiki.ac.id,Singaraja,2025-07-22,platinum,referral
+CUST0185,Lina Permana,perempuan,1977-03-02,08358490070186,linapermana198@gmail.com,Badung,2023-06-16,gold,unknown
+CUST0186, Ayu Asana  ,unknown,2004-01-08,088081560238,ayuasana719gmail.com,Badung,2026-02-01,silver,unknown
+CUST0187,Maya Dewi,perempuan,1969-02-09,081763180097,mayadewi145@instiki.ac.id,Karangasem,2022-11-19,unknown,tiktok
+CUST0188,Rudi Suryani,unknown,1967-10-06,085199689546,rudisuryani735@instiki.ac.id,Klungkung,2024-06-04,gold,ig ads
+CUST0189,Yoga Sukma,perempuan,1992-05-11,no hp belum ada,yogasukma632gmail.com,Gianyar,2022-03-06,regular,instagram
+CUST0190,Ketut Utama,laki-laki,2005-06-09,0841386766198,ketututama208@outlook.com,Kota Singaraja,2022-02-02,platinum,unknown
+CUST0191,Nyoman Pratama,perempuan,1980-06-14,0890470547842,nyomanpratama594@yahoo.com,Singaraja,2022-05-21,platinum,tiktok
+CUST0192,LINA WIJAYA,perempuan,1994-10-24,0867063652766,linawijaya598@gmail.com,Tabanan,2021-11-28,silver,unknown
+CUST0193,Rudi Permana,laki-laki,1994-10-02,089214959272,rudipermana375@outlook.com,Denpasar,2023-01-19,non-member,referral
+CUST0194,Sari Suryani,perempuan,1995-12-18,081803190111,sarisuryani695@outlook.com,Karangasem,2021-09-09,regular,referral
+CUST0195,Nanda Asana,laki-laki,2006-01-10,0867465545837,nandaasana194@,MATARAM,2025-02-19,regular,tiktok
+CUST0196,Ketut Wirawan,laki-laki,1976-03-27,0815033351394,ketutwirawan726@yahoo.com,Singaraja,2022-08-08,unknown,website
+CUST0197,Rudi Santika,perempuan,1983-10-22,08106233615771,rudisantika151@instiki.ac.id,MATARAM,2026-01-09,silver,google ads
+CUST0198,Rina Wirawan,laki-laki,1988-07-05,0880749828948,rinawirawan734@instiki.ac.id,Singaraja,2026-02-04,regular,ig ads
+CUST0199,Rina Wijaya,perempuan,1970-01-14,081350883540,rinawijaya655@outlook.com,MATARAM,2023-02-09,unknown,google ads
+CUST0200,Eka Lestari,perempuan,1966-02-25,0886461558103,ekalestari284@instiki.ac.id,Klungkung,2022-05-17,gold,instagram
+CUST0201,Lina Permana,perempuan,1969-09-07,08726353112749,linapermana785@yahoo.com,Bangli,2024-08-01,platinum,walk-in
+CUST0202,Dwi Pertiwi,laki-laki,1972-07-15,0814959137116,dwipertiwi939@gmail.com,Mataram,2024-12-09,platinum,tiktok
+CUST0203,Citra Saputra,laki-laki,1992-01-07,080677929130,citrasaputra111@gmail.com,Bangli,2025-04-01,gold,website
+CUST0204,Indra Wirawan,unknown,2002-01-17,089984616189,indrawirawan223@yahoo.com,Mataram,2021-07-22,non-member,google ads
+CUST0205,Kadek Suryani,perempuan,1988-12-10,0868249488893,kadeksuryani571@gmail.com,Kab. Karangasem,2025-04-11,silver,instagram
+CUST0206,Kadek Asana,laki-laki,1971-12-06,088727527644,kadekasana67@outlook.com,Badung,2026-06-26,unknown,google ads
+CUST0207,Kadek Saputra,laki-laki,1973-01-04,08336765442455,kadeksaputra756@gmail.com,Singaraja,2024-07-10,regular,instagram
+CUST0208,Budi Suryani,perempuan,1967-01-06,0875455451025,budisuryani571@outlook.com,Badung,2023-07-31,regular,website
+CUST0209,Komang Permana,laki-laki,2005-06-13,0859033034859,komangpermana100@instiki.ac.id,Denpasar,2021-02-25,regular,website
+CUST0210,Rina Kencana,perempuan,1978-06-16,088520942708,rinakencana515@outlook.com,BANGLI,2024-11-15,unknown,instagram
+CUST0211,Lina Mahendra,perempuan,1999-06-07,086514689268,linamahendra425@instiki.ac.id,Badung,2024-09-20,regular,google ads
+CUST0212,Komang Putra,laki-laki,1992-07-11,0862210734949,komangputra881@gmail.com,singaraja,2022-09-07,regular,referral
+CUST0213,Lina Sukma,perempuan,1968-02-11,083882551657,linasukma617@outlook.com,Gianyar,2021-02-10,silver,walk-in
+CUST0214,Rina Kencana,perempuan,1980-07-07,084393469893,rinakencana148@gmail.com,Karangasem,2025-03-04,regular,unknown
+CUST0215,Citra Putra,perempuan,1988-11-04,0808228968740,citraputra548@yahoo.com,Denpasar,2024-08-01,unknown,ig ads
+CUST0216,Citra Wibawa,unknown,1975-12-09,08006671463015,citrawibawa519@gmail.com,Karangasem,2025-08-16,gold,unknown
+CUST0217,Agus Adnyana,perempuan,2002-06-26,08299669917144,agusadnyana289@yahoo.com,Karangasem,2021-12-22,silver,instagram
+CUST0218,Indra Suryani,perempuan,1978-04-28,089264412269,indrasuryani833@outlook.com,Bangli,2022-04-05,unknown,google ads
+CUST0219,Tika Santika,laki-laki,1989-12-14,0899957026333,tikasantika754@outlook.com,Gianyar,2022-03-11,gold,referral
+CUST0220,Nanda Santika,perempuan,1998-07-05,08349289541749,nandasantika267@gmail.com,Singaraja,2022-10-12,unknown,instagram
+CUST0221,PUTU LESTARI,laki-laki,1994-07-04,08810811528559,,Denpasar,2024-12-16,non-member,google ads
+CUST0222, Yoga Saputra  ,laki-laki,1972-07-12,0849509693779,yogasaputra605@gmail.com,Singaraja,2024-10-27,regular,referral
+CUST0223,Gede Wijaya,perempuan,1990-05-06,08761448361685,gedewijaya246@instiki.ac.id,Denpasar,2021-07-09,unknown,referral
+CUST0224,Made Wibawa,perempuan,2005-07-03,0856040839632,madewibawa42@outlook.com,Bangli,2023-06-09,silver,instagram
+CUST0225,,perempuan,1981-06-09,088047377483,ekawibawa600@gmail.com,Mataram,2024-03-10,platinum,tiktok
+CUST0226, Tika Saputra  ,perempuan,1972-01-06,0838669680118,tikasaputra672@instiki.ac.id,Klungkung,2023-03-20,regular,walk-in
+CUST0227,Lina Putra,laki-laki,1999-04-03,08440422833184,linaputra309@instiki.ac.id,Gianyar,2025-06-06,regular,instagram
+CUST0228,Rudi Kencana,laki-laki,1996-04-23,0816644174455,rudikencana63@gmail.com,Singaraja,2026-01-28,unknown,tiktok
+CUST0229,Eka Permana,perempuan,1975-10-07,0894259326185,ekapermana290@gmail.com,Bangli,2025-09-26,silver,unknown
+CUST0230,Putu Adnyana,laki-laki,1967-09-09,0879797681551,putuadnyana918@yahoo.com,Mataram,2022-12-29,gold,referral
+CUST0231,Dian Saputra,laki-laki,1973-02-28,0821274627571,diansaputra207@instiki.ac.id,Mataram,2025-08-05,unknown,google ads
+CUST0232, Adi Suryani  ,perempuan,1998-02-03,08159978948787,adisuryani347@outlook.com,Karangasem,2025-07-10,regular,google ads
+CUST0233,Citra Utama,perempuan,2004-10-21,080377192055,citrautama453@outlook.com,Gianyar,2024-01-20,regular,google ads
+CUST0234,Maya Mahendra,laki-laki,1968-06-09,084989586553,mayamahendra643@outlook.com,Tabanan,2021-08-15,gold,instagram
+CUST0235,Kadek Santika,laki-laki,1988-08-04,084355532444,kadeksantika151@instiki.ac.id,Tabanan,2025-05-14,non-member,tiktok
+CUST0236,Dian Suryani,laki-laki,1998-02-23,08813251332017,diansuryani218@instiki.ac.id,Gianyar,2025-11-03,regular,referral
+CUST0237,Adi Saputra,perempuan,1991-08-19,087544483764,adisaputra318@instiki.ac.id,Kota Singaraja,2021-04-02,regular,ig ads
+CUST0238,Tika Lestari,laki-laki,1984-09-21,08148191072784,tikalestari127@gmail.com,Badung,2025-06-19,non-member,unknown
+CUST0239, Rina Wibawa  ,laki-laki,1985-07-09,081960917201,rinawibawa94@gmail.com,Denpasar,2023-12-18,silver,instagram
+CUST0240,Dian Pertiwi,perempuan,1982-01-11,0855176154857,dianpertiwi476@instiki.ac.id,tabanan,2021-08-24,non-member,google ads
+CUST0241,Maya Suryani,perempuan,1975-01-02,08282150068798,mayasuryani956@instiki.ac.id,Denpasar ,2024-08-30,gold,website
+CUST0242,,perempuan,1994-11-10,08877576008663,nyomanputra17@yahoo.com,Singaraja,2022-03-08,gold,instagram
+CUST0243,Kadek Suryani,perempuan,1979-12-01,08299047609612,kadeksuryani777@outlook.com,Denpasar,2021-01-20,platinum,unknown
+CUST0244,Made Kencana,perempuan,2001-04-17,08549690949264,madekencana747@outlook.com,Gianyar,2022-06-16,platinum,instagram
+CUST0245,Sinta Suryani,laki-laki,1970-10-26,0836048563212,sintasuryani26@yahoo.com,Bangli,2022-11-17,platinum,google ads
+CUST0246,Indra Saputra,unknown,1968-01-13,08410084648764,indrasaputra321@gmail.com,Singaraja,2021-06-25,silver,website
+CUST0247,Agus Pertiwi,laki-laki,1965-10-23,08611015563551,aguspertiwi70@yahoo.com,Denpasar,2021-07-30,regular,website
+CUST0248,Bayu Asana,perempuan,2000-01-14,08464685323189,bayuasana353@yahoo.com,Mataram,2025-09-07,platinum,walk-in
+CUST0249,Putu Adnyana,laki-laki,1989-04-13,0815700118735,putuadnyana189@gmail.com,Tabanan,2022-11-10,regular,google ads
+CUST0250,Budi Saputra,laki-laki,1980-06-26,081811563469,budisaputra382@yahoo.com,Gianyar,2023-07-24,regular,tiktok
+CUST0251,Lina Kusuma,laki-laki,2002-08-07,08735175494567,linakusuma745@gmail.com,Denpasar,2026-06-07,platinum,ig ads
+CUST0252,Dewa Mahendra,laki-laki,1988-05-18,0853443420420,dewamahendra87@yahoo.com,Bangli,2021-11-18,silver,referral
+CUST0253,Kadek Wijaya,unknown,1977-11-11,089779028744,kadekwijaya257@outlook.com,Badung,2022-11-15,unknown,google ads
+CUST0254,Tika Utama,unknown,1995-04-17,08448018374632,tikautama602@instiki.ac.id,Gianyar,2022-03-06,regular,website
+CUST0255,Nanda Asana,perempuan,2001-11-26,0854801506410,nandaasana618@instiki.ac.id,Denpasar,2022-11-08,platinum,referral
+CUST0256, Agus Sukma  ,laki-laki,1991-07-06,081247469556,agussukma114@yahoo.com,Badung,2022-01-11,silver,instagram
+CUST0257,Rudi Santika,perempuan,1994-10-02,0838841643660,rudisantika755@gmail.com,Tabanan,2023-08-01,gold,referral
+CUST0258,Wayan Wijaya,laki-laki,1996-07-25,0842540673783,wayanwijaya567@gmail.com,Mataram,2022-03-21,gold,website
+CUST0259,Dian Suryani,laki-laki,1993-03-16,085307613206,diansuryani841@outlook.com,Singaraja,2022-05-12,silver,instagram
+CUST0260,,laki-laki,1977-04-12,086090867058,ayuwirawan931@yahoo.com,Singaraja,2025-04-21,platinum,google ads
+CUST0261,Kadek Putra,laki-laki,1965-07-21,08302359159819,kadekputra324@gmail.com,Bangli,2021-12-22,non-member,tiktok
+CUST0262, Tika Adnyana  ,laki-laki,2002-08-13,083776032120,tikaadnyana524@yahoo.com,Karangasem,2026-02-11,unknown,website
+CUST0263,Lina Sukma,laki-laki,1983-01-08,088628516049,linasukma868@outlook.com,Karangasem,2024-08-20,gold,google ads
+CUST0264,Maya Dewi,perempuan,1994-05-06,08284933446419,mayadewi739@yahoo.com,Mataram,2025-01-24,non-member,google ads
+CUST0265,Dwi Yudistira,laki-laki,1989-08-10,081105749993,dwiyudistira465@outlook.com,Klungkung,2022-06-11,silver,instagram
+CUST0266,Budi Kencana,laki-laki,1981-12-12,08249370616912,budikencana522@instiki.ac.id,Badung,2026-05-15,gold,instagram
+CUST0267,Lina Utama,perempuan,1970-09-07,08857798157822,linautama898@instiki.ac.id,Badung,2026-01-20,regular,tiktok
+CUST0268,Kadek Wijaya,perempuan,2006-05-24,084810172946,kadekwijaya442@yahoo.com,Denpasar,2023-05-04,gold,google ads
+CUST0269, Kadek Kusuma  ,laki-laki,1995-08-22,080506979434,,Bangli,2022-04-26,gold,walk-in
+CUST0270,Budi Wirawan,perempuan,1971-01-15,08724685606936,budiwirawan892@instiki.ac.id,Bangli,2022-11-08,gold,ig ads
+CUST0271,Budi Wirawan,perempuan,1995-11-28,08770408994894,budiwirawan717@gmail.com,Singaraja,2026-04-08,gold,google ads
+CUST0272,Ketut Santika,perempuan,1981-11-16,08325903977679,ketutsantika975@gmail.com,Denpasar,2022-03-28,regular,google ads
+CUST0273,Made Santika,laki-laki,1972-10-12,088933675623,madesantika131@outlook.com,Badung,2025-03-05,gold,referral
+CUST0274,Yoga Suryani,laki-laki,1967-10-11,0829081789279,yogasuryani317@gmail.com,Singaraja,2025-03-10,non-member,referral
+CUST0275,Adi Yudistira,perempuan,1987-07-13,083780936544,adiyudistira74@outlook.com,Gianyar,2023-08-28,platinum,instagram
+CUST0276,Yoga Asana,laki-laki,1975-01-04,086402469636,yogaasana365@instiki.ac.id,Badung,2024-10-23,unknown,instagram
+CUST0277,Sari Pratama,perempuan,2006-11-17,08146450097180,saripratama231@gmail.com,Singaraja,2023-09-29,unknown,google ads
+CUST0278,Citra Saputra,laki-laki,1972-03-28,085809535490,unknown,Mataram,2024-09-10,regular,google ads
+CUST0279,Citra Santika,laki-laki,2003-09-17,089623160239,citrasantika215@gmail.com,Singaraja,2022-12-23,non-member,tiktok
+CUST0280,Lina Kusuma,unknown,1988-10-22,+628225643097172,linakusuma664@yahoo.com,Badung,2022-01-30,silver,google ads
+CUST0281,Bayu Adnyana,unknown,1983-09-09,08675845267615,bayuadnyana623@gmail.com,Klungkung,2024-03-17,gold,walk-in
+CUST0282,Citra Suryani,unknown,1994-09-10,089430079107,citrasuryani283@instiki.ac.id,Bangli,2025-06-24,regular,instagram
+CUST0283,Dian Adnyana,perempuan,1999-12-04,0827988566968,dianadnyana416@gmail.com,Gianyar,2025-12-24,silver,website
+CUST0284,Sari Sukma,laki-laki,1972-06-22,08399958988004,sarisukma256@gmail.com,Mataram,2023-02-04,gold,tiktok
+CUST0285,Kadek Wibawa,perempuan,1974-07-04,085296417087,,DPS,2023-11-20,gold,instagram
+CUST0286,Dian Kusuma,unknown,1973-06-25,087130608450,diankusuma783@instiki.ac.id,Tabanan,2023-10-12,silver,instagram
+CUST0287,Gede Pertiwi,unknown,1981-12-08,089562109946,gedepertiwi683@instiki.ac.id,Gianyar,2021-08-24,regular,walk-in
+CUST0288,Dian Sukma,laki-laki,1972-05-12,08123,diansukma288@outlook.com,Bangli,2022-09-16,gold,walk-in
+CUST0289,Bayu Utama,laki-laki,2003-02-02,08475114787853,bayuutama601@yahoo.com,Tabanan,2024-07-13,silver,instagram
+CUST0290,Rudi Pertiwi,perempuan,1973-05-02,08891737421126,rudipertiwi979@gmail.com,Bangli,2022-07-16,unknown,google ads
+CUST0291,Nyoman Mahendra,perempuan,2000-02-06,082762850363,nyomanmahendra230@gmail.com,mataram,2022-07-04,regular,tiktok
+CUST0292, Rina Sukma  ,unknown,1979-12-09,087692662432,rinasukma181@outlook.com,Klungkung,2022-12-30,non-member,tiktok
+CUST0293,Sari Asana,perempuan,1994-03-27,0811360029915,sariasana884@yahoo.com,Bangli,2022-01-07,silver,instagram
+CUST0294,Maya Pratama,laki-laki,1973-04-25,+6285880178834,mayapratama86@outlook.com,Badung,2021-03-31,silver,instagram
+CUST0295,Sinta Mahendra,perempuan,1974-01-08,08388111193619,sintamahendra25@yahoo.com,Badung,2023-05-01,gold,tiktok
+CUST0296,Dwi Lestari,perempuan,1984-10-27,08778971147981,dwilestari294@outlook.com,Karangasem,2024-09-28,gold,google ads
+CUST0297,Ketut Utama,perempuan,1991-10-26,08558354567720,ketututama652@outlook.com,Gianyar,2023-09-13,gold,google ads
+CUST0298,Sari Asana,perempuan,2000-07-08,086401545111,sariasana216@yahoo.com,Karangasem,2025-10-14,non-member,tiktok
+CUST0299,Gede Asana,laki-laki,1995-07-24,08750868589574,gedeasana346@instiki.ac.id,Singaraja,2022-09-06,gold,walk-in
+CUST0300,Putu Utama,perempuan,2003-02-27,0861106802505,putuutama710@instiki.ac.id,Denpasar,2024-02-20,platinum,instagram
+CUST0301,Bayu Kencana,perempuan,1967-01-11,0879704718153,,Badung,2023-09-18,regular,tiktok
+CUST0302,Made Wijaya,perempuan,2006-03-25,0841269076296,madewijaya736@yahoo.com,Singaraja,2022-03-18,unknown,google ads
+CUST0303,Indra Mahendra,laki-laki,1970-08-04,080749974999,indramahendra466@outlook.com,Gianyar,2025-05-20,regular,instagram
+CUST0304,Agus Permana,perempuan,1988-02-22, 086511358286 ,aguspermana424@instiki.ac.id,Gianyar,2022-10-05,unknown,google ads
+CUST0305,Nanda Utama,laki-laki,1969-06-11,+6289125970879,nandautama619@instiki.ac.id,Badung,2022-11-05,non-member,referral
+CUST0306,Made Asana,perempuan,1993-07-17,081945794958,madeasana220@outlook.com,Gianyar,2022-09-03,platinum,google ads
+CUST0307,RINA SANTIKA,laki-laki,1974-08-28,+62898665071676,rinasantika325@gmail.com,GIANYAR,2026-03-28,regular,website
+CUST0308,Wayan Mahendra,perempuan,1996-11-15,089435142666,wayanmahendra424@instiki.ac.id,Denpasar,2024-12-03,silver,google ads
+CUST0309,Made Pratama,perempuan,2004-09-04,087518937496,madepratama649@instiki.ac.id,Badung,2023-10-14,gold,walk-in
+CUST0310,Rama Kusuma,laki-laki,1991-11-08,08539929168851,ramakusuma5gmail.com,Klungkung,2026-02-06,gold,instagram
+CUST0311,Ketut Wibawa,laki-laki,1997-02-21,0820465079037,ketutwibawa591@instiki.ac.id,MATARAM,2021-09-16,gold,tiktok
+CUST0312,Wayan Dewi,laki-laki,1989-05-22,081911210892,wayandewi53@outlook.com,Tabanan,2025-05-17,unknown,google ads
+CUST0313,Budi Santika,unknown,1976-05-01,0895052165572,budisantika926@yahoo.com,Bangli,2021-11-26,regular,website
+CUST0314,Gede Asana,perempuan,1970-06-23,082187917512,gedeasana565@outlook.com,Badung,2026-05-07,unknown,instagram
+CUST0315,Maya Santika,laki-laki,1977-10-12,08869301373063,mayasantika383@gmail.com,Klungkung,2023-05-30,gold,instagram
+CUST0316,Agus Kencana,laki-laki,1969-07-10,08084733184941,aguskencana617@yahoo.com,Kab. Tabanan,2024-02-25,platinum,unknown
+CUST0317,,perempuan,1973-07-02,0833074029469,linakencana918@gmail.com,Denpasar,2022-08-06,silver,instagram
+CUST0318,Komang Saputra,unknown,1992-04-06,08827190368211,komangsaputra91@yahoo.com,Denpasar,2025-01-23,gold,unknown
+CUST0319,Lina Suryani,perempuan,2001-08-22,0858672090028,linasuryani502@outlook.com,Bangli,2022-05-08,gold,referral
+CUST0320,Tika Pertiwi,laki-laki,1988-07-15,08618728106429,tikapertiwi889@yahoo.com,gianyar,2026-02-21,non-member,google ads
+CUST0321,Ayu Suryani,laki-laki,1989-12-14,0810211852528,ayusuryani199@outlook.com,Karangasem,2024-08-21,non-member,google ads
+CUST0322,Dian Dewi,perempuan,1983-12-20,08230181043120,diandewi295@gmail.com,Klungkung,2024-07-28,gold,ig ads
+CUST0323,Tika Putra,perempuan,2001-11-10,08343562483356,tikaputra856@yahoo.com,Singaraja,2021-02-05,unknown,google ads
+CUST0324,Gede Pratama,perempuan,1974-06-16,089312659981,gedepratama32@yahoo.com,Mataram,2022-03-28,gold,instagram
+CUST0325,Wayan Dewi,laki-laki,2015-01-01,0891652514024,wayandewi815@instiki.ac.id,Kab. Klungkung,2022-12-05,unknown,referral
+CUST0326,Ayu Kusuma,perempuan,1997-11-25,08920926339895,ayukusuma575@yahoo.com,Kota Denpasar,2025-05-28,gold,unknown
+CUST0327,Nyoman Asana,unknown,1970-05-19,0865633494907,nyomanasana950@instiki.ac.id,tabanan,2022-09-17,regular,walk-in
+CUST0328,Komang Wirawan,laki-laki,1968-07-05,08291-5856-815,komangwirawan413@gmail.com,Karangasem,2022-08-24,gold,google ads
+CUST0329,Komang Putra,perempuan,1984-10-11,085210539241,komangputra737@gmail.com,singaraja,2021-11-13,unknown,unknown
+CUST0330,Lina Pratama,perempuan,1980-03-17,0836144045036,linapratama760@yahoo.com,Gianyar,2024-09-08,regular,website
+CUST0331,Rama Suryani,perempuan,1997-09-07,0848176908496,ramasuryani358@instiki.ac.id,singaraja,2023-01-03,gold,unknown
+CUST0332,Bayu Wirawan,laki-laki,1975-04-04,08718739902074,bayuwirawan682@gmail.com,Karangasem,2021-03-02,regular,tiktok
+CUST0333,Budi Asana,perempuan,1977-05-16,080090010758,budiasana449@outlook.com,Singaraja,2022-02-14,unknown,walk-in
+CUST0334,Rudi Permana,perempuan,1973-02-15,084050828338,rudipermana438@instiki.ac.id,singaraja,2025-10-14,regular,instagram
+CUST0335,Citra Saputra,unknown,2006-02-01,0896820997709,citrasaputra347@instiki.ac.id,Mataram,2022-06-23,silver,google ads
+CUST0336,Nyoman Sukma,perempuan,2006-06-14,085867507644,nyomansukma490@outlook.com,gianyar,2022-04-07,gold,website
+CUST0337,,perempuan,1979-07-24,+6281103622641,nandasukma771@gmail.com,Bangli,2021-01-21,unknown,website
+CUST0338,Agus Mahendra,laki-laki,2006-04-17,08409853517702,agusmahendra915@outlook.com,Tabanan,2022-08-23,silver,instagram
+CUST0339,Nyoman Kusuma,perempuan,1970-01-09,0814035306899,nyomankusuma876@instiki.ac.id,Denpasar,2026-05-31,regular,website
+CUST0340,Tika Wibawa,perempuan,1968-02-18,08294929262972,tikawibawa398@outlook.com,Bangli,2025-03-21,regular,referral
+CUST0341,Kadek Mahendra,perempuan,1976-08-15,0809263017281,kadekmahendra18gmail.com,Denpasar,2022-06-26,regular,walk-in
+CUST0342,,unknown,2000-12-08,08021510258604,ketutpertiwi63@outlook.com,Denpasar,2021-03-27,gold,website
+CUST0343,Dian Mahendra,laki-laki,1983-03-19,08793561769995,dianmahendra27@gmail.com,Karangasem,2021-04-02,non-member,google ads
+CUST0344,Nina Sukma,unknown,1993-06-09,0839649405034,ninasukma200@outlook.com,MATARAM,2023-12-02,gold,google ads
+CUST0345,Yoga Kencana,perempuan,1983-06-11,088801259710,yogakencana121@gmail.com,Bangli,2025-06-18,silver,tiktok
+CUST0346,Nanda Utama,laki-laki,2000-04-23,08073444824117,nandautama301@gmail.com,Mataram,2023-04-04,silver,tiktok
+CUST0347,Yoga Suryani,laki-laki,2002-05-25,08843311879255,yogasuryani100@yahoo.com,Karangasem,2023-11-08,silver,referral
+CUST0348,Putu Lestari,laki-laki,1971-04-22,08957-0802-957,putulestari286@yahoo.com,Singaraja,2024-05-26,silver,google ads
+CUST0349,Dian Kusuma,laki-laki,1972-06-26,08577394973868,diankusuma81@yahoo.com,bangli,2022-07-25,platinum,tiktok
+CUST0350,Yoga Dewi,laki-laki,1976-12-16,084467066623,yogadewi290@yahoo.com,Tabanan,2025-07-25,regular,walk-in
+CUST0351,Dian Utama,perempuan,1971-04-04,0896331888660,dianutama987@outlook.com,Singaraja,2022-08-29,non-member,instagram
+CUST0352,Nyoman Santika,unknown,1990-05-02,085719615903,nyomansantika275@instiki.ac.id,Karangasem,2023-05-21,gold,google ads
+CUST0353,Rudi Dewi,laki-laki,1999-07-28,08208755702066,rudidewi736@yahoo.com,Denpasar,2021-11-18,non-member,instagram
+CUST0354,Tika Wijaya,perempuan,1991-01-01,0874734095342,tikawijaya761@yahoo.com,Klungkung,2024-12-11,regular,google ads
+CUST0355,Adi Adnyana,unknown,1999-12-04,08131605295048,adiadnyana464@yahoo.com,Bangli,2025-04-12,platinum,instagram
+CUST0356,Eka Mahendra,perempuan,1985-12-19,08492445779401,ekamahendra614@instiki.ac.id,Kab. Klungkung,2021-03-16,gold,walk-in
+CUST0357,Ayu Wibawa,perempuan,1996-03-24,08238512689364,ayuwibawa896@instiki.ac.id,badung,2023-12-11,gold,tiktok
+CUST0358,Adi Santika,laki-laki,1965-05-23,083526928853,adisantika193@yahoo.com,Singaraja,2021-05-18,regular,google ads
+CUST0359,Made Kencana,unknown,1976-05-19,08697692022961,madekencana105@yahoo.com,Tabanan,2022-07-28,regular,tiktok
+CUST0360,Eka Adnyana,unknown,1980-09-13,08899878547654,ekaadnyana387@instiki.ac.id,Singaraja,2021-08-29,unknown,website
+CUST0361,Dwi Yudistira,perempuan,1989-06-06,0895026639720,dwiyudistira956@gmail.com,Tabanan,2022-01-27,unknown,unknown
+CUST0362,Ketut Adnyana,unknown,1971-01-12,080600591608,ketutadnyana30@yahoo.com,Singaraja,2024-01-23,gold,unknown
+CUST0363,Rudi Pratama,perempuan,1968-02-07,0817802335654,rudipratama845@yahoo.com,Karangasem,2025-09-12,silver,tiktok
+CUST0364,Indra Lestari,unknown,1994-02-24,083322548219,indralestari966@yahoo.com,Denpasar,2023-02-07,silver,ig ads
+CUST0365,Sari Pertiwi,perempuan,1975-01-27,08726587072401,saripertiwi600@instiki.ac.id,Karangasem,2025-08-31,gold,ig ads
+CUST0366,Bayu Utama,laki-laki,1971-11-12,0834108454382,bayuutama891@gmail.com,Karangasem,2022-10-23,non-member,referral
+CUST0367,Indra Pertiwi,laki-laki,2001-07-19,089516700713,indrapertiwi30@yahoo.com,Tabanan,2022-07-06,gold,walk-in
+CUST0368,Wayan Wijaya,perempuan,1970-12-08,089687701717,wayanwijaya158@,Klungkung,2023-06-14,non-member,unknown
+CUST0369,Sari Adnyana,unknown,1979-10-06,086112436423,sariadnyana787@yahoo.com,Badung,2021-02-25,non-member,tiktok
+CUST0370,Maya Saputra,laki-laki,1971-11-28,0866404718957,mayasaputra415@gmail.com,Mataram,2024-11-06,gold,google ads
+CUST0371,Sinta Utama,unknown,1986-12-19, 0808405346702 ,sintautama265@yahoo.com,Bangli,2021-01-15,regular,instagram
+CUST0372,Gede Sukma,laki-laki,1970-09-04,08288754031968,gedesukma130@yahoo.com,Karangasem,2021-12-25,silver,website
+CUST0373,EKA UTAMA,laki-laki,1901-01-01,08576052926150,ekautama857@instiki.ac.id,Klungkung,2022-06-11,regular,referral
+CUST0374,Yoga Asana,laki-laki,2005-06-04,0856339033447,,bangli,2025-06-07,non-member,referral
+CUST0375,Lina Adnyana,perempuan,1998-06-10,0854772793539,linaadnyana299@outlook.com,BADUNG,2022-03-02,silver,unknown
+CUST0376,Indra Utama,perempuan,1991-10-09,0855247291840,indrautama328@outlook.com,Gianyar,2022-03-22,gold,google ads
+CUST0377, Eka Wibawa  ,laki-laki,1973-10-20,08669067351947,ekawibawa516@gmail.com,BANGLI,2022-04-05,platinum,website
+CUST0378,Rama Pratama,laki-laki,2003-08-08,082707645437,ramapratama816@yahoo.com,Badung,2022-05-17,silver,unknown
+CUST0379,Citra Pratama,laki-laki,1983-07-27,081875773612,citrapratama843@gmail.com,Mataram,2021-05-03,gold,google ads
+CUST0380,Indra Putra,unknown,1993-06-26,082332916442,indraputra462@outlook.com,Singaraja,2024-11-12,gold,unknown
+CUST0381,NYOMAN PUTRA,laki-laki,1974-10-01,089655539684,nyomanputra266@outlook.com,Bangli,2022-09-13,silver,website
+CUST0382,Putu Asana,laki-laki,1972-11-07,08873069529850,putuasana366@instiki.ac.id,Tabanan,2025-06-05,platinum,walk-in
+CUST0383,Citra Putra,unknown,1967-10-09,085025545736,citraputra566@outlook.com,Gianyar,2021-12-30,unknown,walk-in
+CUST0384, Dwi Adnyana  ,unknown,, 0864155928225 ,dwiadnyana797@yahoo.com,Tabanan,2023-05-31,gold,ig ads
+CUST0385,Ketut Wijaya,perempuan,1993-06-21,0874692631311,ketutwijaya704@yahoo.com,Gianyar,2021-07-13,unknown,unknown
+CUST0386,Putu Kusuma,laki-laki,1988-03-10,0809046142826,putukusuma342@outlook.com,Klungkung,2022-09-14,regular,website
+CUST0387,Rina Yudistira,laki-laki,2004-09-15,08490669426316,rinayudistira877@outlook.com,Bangli,2022-03-17,regular,google ads
+CUST0388,Rina Wibawa,laki-laki,1984-10-07,08861786793772,rinawibawa576@gmail.com,Badung,2024-04-22,gold,website
+CUST0389, Nyoman Wirawan  ,laki-laki,2006-07-14,085998352300,nyomanwirawan406@instiki.ac.id,Kab. Klungkung,2021-09-02,gold,google ads
+CUST0390,Bayu Suryani,perempuan,1969-11-14,086356840508,bayusuryani838@outlook.com,Kab. Badung,2025-03-20,gold,referral
+CUST0391,Sinta Suryani,laki-laki,2001-06-23,08123,sintasuryani889@yahoo.com,karangasem,2025-08-10,non-member,instagram
+CUST0392,Budi Sukma,laki-laki,1989-10-27,081467319732,budisukma128@gmail.com,TABANAN,2022-02-26,non-member,instagram
+CUST0393,Sari Permana,perempuan,2006-05-08,0808105140527,saripermana719@gmail.com,Badung,2023-06-09,gold,instagram
+CUST0394,Komang Lestari,unknown,1975-01-16,083808903551,komanglestari209@outlook.com,Mataram,2025-05-30,silver,ig ads
+CUST0395,Tika Yudistira,laki-laki,2005-01-10,08604851581677,tikayudistira488@instiki.ac.id,Bangli,2025-07-16,platinum,walk-in
+CUST0396,Rina Suryani,unknown,1982-03-11,087906823048,rinasuryani433@outlook.com,Kab. Klungkung,2024-03-28,platinum,ig ads
+CUST0397,Agus Saputra,laki-laki,1986-06-06,0872740509817,agussaputra262@outlook.com,MATARAM,2023-11-20,non-member,google ads
+CUST0398,Tika Pertiwi,perempuan,1997-04-05,085505569116,tikapertiwi861@yahoo.com,Badung,2025-12-19,platinum,tiktok
+CUST0399,Tika Dewi,perempuan,1990-05-13,082539690418,tikadewi923@instiki.ac.id,Bangli,2026-04-28,platinum,instagram
+CUST0400,Budi Kencana,perempuan,1979-05-05,08236557524856,budikencana915@instiki.ac.id,bangli,2021-05-25,regular,instagram
+CUST0401,Kadek Suryani,laki-laki,1996-05-08,08474017879636,kadeksuryani536@gmail.com,Klungkung,2024-12-24,regular,google ads
+CUST0402,Putu Kencana,perempuan,1982-02-25,08365795173694,putukencana847@instiki.ac.id,Singaraja,2024-09-25,gold,ig ads
+CUST0403,Ayu Utama,perempuan,1992-11-01,0836392736671,,Mataram,2025-05-12,gold,instagram
+CUST0404,Tika Adnyana,perempuan,1999-12-26,08132738879315,tikaadnyana857@yahoo.com,Gianyar,2024-06-16,regular,google ads
+CUST0405,Dwi Wijaya,perempuan,1990-05-05,0869328219026,dwiwijaya734@outlook.com,Bangli,2024-05-09,platinum,tiktok
+CUST0406,Adi Wirawan,perempuan,2000-10-07,0877982399339,adiwirawan423@yahoo.com,tabanan,2024-02-14,gold,google ads
+CUST0407,Citra Adnyana,laki-laki,2003-04-24,08491550381607,citraadnyana357@yahoo.com,Mataram,2025-08-20,regular,unknown
+CUST0408,Budi Dewi,perempuan,1984-06-08,08075700411979,budidewi584@instiki.ac.id,Gianyar,2024-11-28,silver,website
+CUST0409,Bayu Utama,laki-laki,1973-06-06,0823604028056,bayuutama99@outlook.com,Bangli,2023-08-30,regular,instagram
+CUST0410,Adi Kencana,laki-laki,1976-04-21,0858781180059,adikencana636@instiki.ac.id,Klungkung,2026-05-12,regular,referral
+CUST0411,Bayu Pertiwi,laki-laki,2003-03-20,086021947009,bayupertiwi943@outlook.com,Gianyar,2022-01-31,silver,google ads
+CUST0412,Nanda Pertiwi,perempuan,1990-09-21,0840015639776,nandapertiwi206@outlook.com,Karangasem,2023-12-05,regular,unknown
+CUST0413,Ketut Santika,perempuan,1984-07-07,085602412374,ketutsantika361@gmail.com,Mataram,2021-04-07,regular,instagram
+CUST0414,NANDA MAHENDRA,laki-laki,1986-03-13,08684586287264,nandamahendra847@yahoo.com,Badung,2025-07-25,platinum,ig ads
+CUST0415,Lina Utama,laki-laki,1979-02-21,08269352511889,linautama118@gmail.com,Denpasar,2021-09-21,gold,google ads
+CUST0416,Dian Saputra,perempuan,1976-02-25,086597700182,diansaputra711@gmail.com,Kota Singaraja,2023-03-06,regular,instagram
+CUST0417,Rudi Wijaya,laki-laki,1993-01-28,0806456193112,rudiwijaya452@gmail.com,Klungkung,2022-11-19,non-member,unknown
+CUST0418,Indra Sukma,perempuan,1995-10-21,0839491531619,indrasukma396@outlook.com,Tabanan,2024-08-21,gold,instagram
+CUST0419,Komang Sukma,perempuan,1979-07-05,0843615275977,komangsukma861@outlook.com,Klungkung,2024-01-14,non-member,website
+CUST0420,Budi Asana,perempuan,1984-10-14,0814636275147,budiasana53@yahoo.com,TABANAN,2023-07-16,platinum,tiktok
+CUST0421,,unknown,2005-01-22,083921283958,rinawirawan100@gmail.com,Singaraja,2025-02-14,regular,referral
+CUST0422,Ketut Asana,unknown,2004-07-06,08990084475934,ketutasana576@instiki.ac.id,Mataram,2026-02-08,regular,ig ads
+CUST0423,Rama Santika,unknown,1976-03-20,08379067084181,ramasantika308@instiki.ac.id,Karangasem,2021-05-22,regular,ig ads
+CUST0424,Ayu Putra,laki-laki,1986-01-09,08053143623359,ayuputra768@instiki.ac.id,Gianyar,2023-06-06,gold,website
+CUST0425,Dewa Adnyana,laki-laki,1970-11-11,081878008861,dewaadnyana883@,Mataram,2023-07-11,unknown,website
+CUST0426,Dwi Saputra,perempuan,1970-03-03,0887474758450,dwisaputra736@,Badung,2026-02-24,platinum,google ads
+CUST0427,Dewa Lestari,laki-laki,1975-07-21,0875692700376,dewalestari857@outlook.com,Badung,2022-04-12,unknown,instagram
+CUST0428,Rina Kencana,laki-laki,2003-11-03,0834572164837,rinakencana583@outlook.com,Badung,2024-11-30,unknown,ig ads
+CUST0429,Eka Pratama,perempuan,2005-03-13,080313033952,ekapratama375@gmail.com,Bangli,2023-02-21,non-member,instagram
+CUST0430,Dian Sukma,perempuan,1985-12-16,089633665533,diansukma623@outlook.com,Gianyar,2026-05-06,unknown,google ads
+CUST0431,Eka Putra,laki-laki,1985-11-16,0875976825838,ekaputra806@outlook.com,Karangasem,2022-04-24,gold,google ads
+CUST0432,Dwi Kusuma,laki-laki,1982-12-05,0857943828196,dwikusuma373@gmail.com,Singaraja,2022-01-31,regular,walk-in
+CUST0433,Citra Pratama,perempuan,1966-01-21,085712274119,citrapratama660@instiki.ac.id,BANGLI,2022-08-30,gold,tiktok
+CUST0434,Sinta Pratama,unknown,1976-06-20,087749111703,sintapratama857@gmail.com,Bangli,2023-03-22,silver,ig ads
+CUST0435,Rudi Wibawa,unknown,2000-02-27,08606640799133,rudiwibawa213@instiki.ac.id,Denpasar,2021-11-14,regular,ig ads
+CUST0436,Sinta Wijaya,laki-laki,1979-10-16,0825972551263,sintawijaya8@outlook.com,Bangli,2022-03-04,silver,referral
+CUST0437,Dwi Pertiwi,perempuan,1967-07-26,088830658253,dwipertiwi110@yahoo.com,Buleleng,2021-08-19,platinum,ig ads
+CUST0438,Gede Santika,perempuan,1975-08-16,+6286899335102,gedesantika575@outlook.com,Bangli,2025-03-24,silver,referral
+CUST0439,Wayan Sukma,perempuan,1994-04-04,08620506233044,wayansukma942@gmail.com,Denpasar,2022-06-23,regular,google ads
+CUST0440,Citra Mahendra,laki-laki,1966-11-09,08849-4280-35441,citramahendra987@yahoo.com,Klungkung,2022-07-02,gold,website
+CUST0441,Eka Lestari,perempuan,1983-03-27,0864568399136,ekalestari689@instiki.ac.id,Karangasem,2022-12-13,gold,walk-in
+CUST0442,Made Wibawa,perempuan,1967-09-04,0843839582347,madewibawa590@gmail.com,bangli,2024-01-20,gold,walk-in
+CUST0443,Nina Saputra,laki-laki,1984-04-25,080117029434,ninasaputra416@outlook.com,Mataram,2024-11-24,non-member,website
+CUST0444,Dwi Kencana,perempuan,1967-11-16,08745896939702,dwikencana33@instiki.ac.id,Bangli,2024-04-30,silver,ig ads
+CUST0445,Putu Wirawan,perempuan,2000-12-28,089454639605,putuwirawan463@yahoo.com,Karangasem,2022-09-27,unknown,referral
+CUST0446,Wayan Wirawan,laki-laki,1969-04-16,08547891119604,wayanwirawan498@,Denpasar,2021-11-14,gold,google ads
+CUST0447,Ayu Kusuma,perempuan,1969-02-09,080011655496,ayukusuma899@outlook.com,Singaraja,2021-05-18,regular,walk-in
+CUST0448,,unknown,1965-02-17,0881440365811,komangutama682@outlook.com,Klungkung,2025-06-03,silver,ig ads
+CUST0449,Bayu Lestari,laki-laki,2005-06-08,081734829495,bayulestari848@outlook.com,Badung,2025-09-16,gold,walk-in
+CUST0450,Dian Wijaya,laki-laki,2000-02-23,0835339538669,dianwijaya914@yahoo.com,Klungkung,2021-05-16,gold,ig ads
+CUST0451,Rina Yudistira,laki-laki,2005-05-09,0891362561678,rinayudistira896@outlook.com,Singaraja,2022-05-31,gold,google ads
+CUST0452,Nina Suryani,perempuan,1983-11-08,08255162989019,ninasuryani211@outlook.com,Tabanan,2025-01-23,regular,google ads
+CUST0453,Nyoman Sukma,laki-laki,2003-02-16,080015107406,nyomansukma448@instiki.ac.id,Tabanan,2023-09-30,regular,referral
+CUST0454,Putu Wirawan,perempuan,2000-06-27,085015698124,,tabanan,2026-03-16,platinum,referral
+CUST0455,Yoga Mahendra,perempuan,1989-08-07,0887072648305,yogamahendra238@gmail.com,Tabanan,2025-10-06,platinum,website
+CUST0456,Dwi Utama,perempuan,1985-06-13,086560705304,dwiutama281@yahoo.com,Badung,2022-03-23,non-member,referral
+CUST0457,Sari Kusuma,laki-laki,2002-11-17,080600942829,sarikusuma614@yahoo.com,klungkung,2025-10-15,silver,walk-in
+CUST0458,Bayu Lestari,unknown,1975-04-01,087531517312,bayulestari828@yahoo.com,Denpasar,2023-05-17,regular,instagram
+CUST0459,Dian Asana,laki-laki,1988-10-26,08703047635459,dianasana286@instiki.ac.id,Denpasar,2024-06-01,non-member,referral
+CUST0460,Ketut Pertiwi,perempuan,1978-02-20,0847277457173,ketutpertiwi377@outlook.com,Bangli,2021-03-16,regular,ig ads
+CUST0461,Sari Dewi,perempuan,1980-03-21,0802850980335,saridewi945@gmail.com,Singaraja,2021-04-16,regular,instagram
+CUST0462,Lina Pertiwi,laki-laki,2004-08-12,0845657591837,linapertiwi637@outlook.com,Tabanan,2022-11-16,gold,tiktok
+CUST0463,Made Wirawan,perempuan,1967-05-01,0852900824049,madewirawan977@yahoo.com,Tabanan,2021-03-27,silver,ig ads
+CUST0464,Dwi Permana,perempuan,2001-09-18,08525820435474,dwipermana911@outlook.com,Karangasem,2022-06-13,regular,google ads
+CUST0465,Putu Putra,laki-laki,1974-02-23,086967904449,putuputra556@outlook.com,Mataram,2026-01-28,regular,walk-in
+CUST0466,Nanda Utama,laki-laki,1980-05-08,080714897610,nandautama626@yahoo.com,Singaraja,2025-10-06,gold,website
+CUST0467,Ayu Lestari,perempuan,2002-02-02,0815658206266,ayulestari630@gmail.com,Badung ,2021-03-21,regular,instagram
+CUST0468,Yoga Lestari,unknown,1997-05-10,0824700819172,yogalestari670@instiki.ac.id,Karangasem,2023-01-05,platinum,ig ads
+CUST0469,Nanda Yudistira,laki-laki,1978-08-21,0814637313943,nandayudistira35@outlook.com,Badung,2024-12-23,gold,instagram
+CUST0470,Nyoman Wibawa,perempuan,1974-01-05,08678-3048-523,nyomanwibawa246@instiki.ac.id,Gianyar,2022-11-17,non-member,google ads
+CUST0471,,laki-laki,1983-09-25,0884485982288,ekasukma468@gmail.com,Tabanan,2024-01-26,regular,instagram
+CUST0472,Putu Sukma,unknown,1990-01-14,085976360926,putusukma49@gmail.com,Mataram,2022-05-05,platinum,instagram
+CUST0473, Ketut Yudistira  ,perempuan,1970-06-21,08214737296601,ketutyudistira252@,Karangasem,2023-05-30,silver,referral
+CUST0474,Indra Suryani,laki-laki,1999-08-17,083197969791,indrasuryani126@instiki.ac.id,Badung,2025-09-07,platinum,ig ads
+CUST0475,Adi Santika,perempuan,1971-09-25,08092694736104,adisantika832@instiki.ac.id,karangasem,2023-06-05,gold,website
+CUST0476,Rina Suryani,laki-laki,1998-09-25,08876254019696,rinasuryani120@yahoo.com,Denpasar,2024-05-02,regular,website
+CUST0477,Rudi Permana,perempuan,1991-01-01,083023812822,rudipermana292@outlook.com,Badung,2022-09-07,silver,google ads
+CUST0478,Wayan Yudistira,laki-laki,1967-05-14,08084-1198-2319,wayanyudistira96@outlook.com,Mataram,2023-04-07,gold,tiktok
+CUST0479,PUTU WIBAWA,perempuan,2001-12-25,088219452687,putuwibawa863@yahoo.com,Mataram,2022-07-14,regular,google ads
+CUST0480,Gede Kusuma,perempuan,2006-10-04,08392102164341,gedekusuma991@yahoo.com,Tabanan,2025-07-26,gold,website
+CUST0481,Yoga Pertiwi,perempuan,2005-03-07,0842417875212,yogapertiwi399@outlook.com,Bangli,2022-02-17,regular,ig ads
+CUST0482,Made Kencana,laki-laki,1993-04-23,080242959175,madekencana885@outlook.com,Mataram,2022-04-05,regular,instagram
+CUST0483,Putu Mahendra,laki-laki,2000-10-19,08123,putumahendra819@yahoo.com,BADUNG,2026-05-16,platinum,website
+CUST0484,Sari Adnyana,perempuan,1979-07-18,no hp belum ada,sariadnyana17@gmail.com,karangasem,2023-10-07,unknown,walk-in
+CUST0485,Dwi Saputra,perempuan,1999-12-21,0882430592433,,Tabanan,2024-05-10,regular,google ads
+CUST0486,Yoga Kusuma,laki-laki,1967-12-06,080773778468,yogakusuma201@yahoo.com,Kota Denpasar,2022-04-25,gold,instagram
+CUST0487,Dewa Wijaya,laki-laki,1975-05-23,0846722277043,dewawijaya533@outlook.com,Gianyar,2022-04-15,silver,tiktok
+CUST0488,Gede Yudistira,perempuan,1990-11-19,085682535231,gedeyudistira730@yahoo.com,TABANAN,2023-09-09,platinum,tiktok
+CUST0489,Citra Wijaya,perempuan,1992-12-21,0807776870176,citrawijaya560@gmail.com,tabanan,2021-05-27,silver,ig ads
+CUST0490,Lina Permana,unknown,2003-01-24,0820865449017,linapermana154@outlook.com,Mataram,2026-06-07,gold,instagram
+CUST0491,EKA SURYANI,laki-laki,1981-04-13,08147593031575,ekasuryani354@outlook.com,MATARAM,2021-06-01,non-member,unknown
+CUST0492,Agus Wirawan,unknown,2004-11-28,08155062819495,aguswirawan947@yahoo.com,Mataram,2025-05-01,silver,instagram
+CUST0493,Yoga Wijaya,perempuan,1983-12-06,083752370882,yogawijaya535@outlook.com,Gianyar,2024-10-20,gold,website
+CUST0494,Ketut Utama,perempuan,1986-09-22,0878595902126,ketututama192@outlook.com,Denpasar,2023-01-26,regular,website
+CUST0495,Agus Wirawan,perempuan,1986-01-10,0815581788074,aguswirawan704@gmail.com,Gianyar,2024-11-10,silver,google ads
+CUST0496,Putu Kencana,perempuan,1978-03-13,089657334545,putukencana660@outlook.com,Tabanan,2023-10-06,regular,tiktok
+CUST0497,Nina Pratama,perempuan,1972-09-05,08291740623710,ninapratama858@gmail.com,Denpasar,2023-04-30,regular,google ads
+CUST0498,Putu Utama,perempuan,2002-03-25,082230207715,putuutama418@yahoo.com,Tabanan,2021-02-24,regular,website
+CUST0499,,laki-laki,1971-02-24,085238080143,ekawibawa132@instiki.ac.id,Bangli,2023-11-30,platinum,referral
+CUST0500,Ayu Wibawa,perempuan,1971-08-21,0829135797328,ayuwibawa868@instiki.ac.id,Karangasem,2024-03-17,gold,instagram
+CUST0501,Lina Permana,laki-laki,1988-08-23,088210995177,linapermana711@gmail.com,Tabanan,2021-07-29,non-member,referral
+CUST0502,Made Pertiwi,laki-laki,2002-07-21,08789818827745,madepertiwi975@yahoo.com,Singaraja,2023-01-20,regular,google ads
+CUST0503,Lina Saputra,perempuan,1966-11-15,0866329187898,linasaputra179@yahoo.com,Bangli,2026-01-01,silver,tiktok
+CUST0504,Rina Pratama,unknown,1990-10-25,0840804466115,rinapratama368@yahoo.com,Bangli,2021-10-29,silver,referral
+CUST0505,Budi Yudistira,perempuan,1984-09-09,086569391932,budiyudistira642@gmail.com,Klungkung,2025-05-03,gold,instagram
+CUST0506,Budi Pertiwi,perempuan,1983-11-20,08966036284530,budipertiwi75@outlook.com,Badung,2021-06-14,non-member,instagram
+CUST0507,Sari Pratama,perempuan,1996-12-21,087235501229,saripratama846@instiki.ac.id,Gianyar,2025-11-22,gold,walk-in
+CUST0508,,laki-laki,1978-03-22,08934593148535,kadeksuryani105@gmail.com,Bangli,2021-01-22,gold,instagram
+CUST0509,Wayan Pertiwi,laki-laki,1982-05-02,089745908688,wayanpertiwi243@instiki.ac.id,Bangli,2023-06-03,silver,walk-in
+CUST0510,Ketut Kencana,unknown,2003-08-08,08163027907574,ketutkencana777@instiki.ac.id,Bangli,2023-10-04,unknown,ig ads
+CUST0511,Tika Adnyana,perempuan,1974-01-12,08360383754125,tikaadnyana783@gmail.com,Bangli,2025-05-17,gold,google ads
+CUST0512,Rina Kencana,laki-laki,1967-09-19,089198796284,rinakencana548@outlook.com,Gianyar,2024-05-01,regular,google ads
+CUST0513,Wayan Wirawan,laki-laki,2000-11-03,086431843176,wayanwirawan663@gmail.com,Gianyar ,2023-11-15,non-member,google ads
+CUST0514,Gede Suryani,perempuan,1999-03-28,08547756066736,gedesuryani639@instiki.ac.id,Badung,2023-02-27,gold,instagram
+CUST0515,Yoga Suryani,perempuan,1975-05-18,08318612967878,yogasuryani181@outlook.com,Karangasem,2021-09-13,silver,website
+CUST0516,Made Santika,laki-laki,1995-03-11,0857329553394,madesantika399@yahoo.com,Klungkung,2025-01-19,gold,instagram
+CUST0517,Indra Mahendra,perempuan,1984-11-20,085752082334,indramahendra123@gmail.com,Singaraja,2022-02-02,silver,walk-in
+CUST0518,Dwi Dewi,laki-laki,1998-02-08,086619703469,dwidewi818@instiki.ac.id,Kab. Karangasem,2025-09-29,regular,unknown
+CUST0519,INDRA ADNYANA,laki-laki,1997-09-18,0849854752817,indraadnyana878@outlook.com,Gianyar,2022-04-27,regular,google ads
+CUST0520,Sari Santika,perempuan,2015-01-01,-,sarisantika312@gmail.com,Bangli,2022-08-13,silver,walk-in
+CUST0521,Dewa Wibawa,perempuan,1983-05-10,08924649610357,dewawibawa872@instiki.ac.id,MATARAM,2021-07-25,silver,google ads
+CUST0522,Citra Yudistira,perempuan,1977-02-05,0878544253574,citrayudistira205@yahoo.com,Gianyar,2021-10-01,gold,tiktok
+CUST0523,Agus Santika,laki-laki,2005-05-16,08887362108796,agussantika139@instiki.ac.id,Kota Singaraja,2024-02-26,platinum,ig ads
+CUST0524,Nanda Kencana,laki-laki,1966-06-06,089776562521,nandakencana177@yahoo.com,Tabanan,2026-05-14,platinum,unknown
+CUST0525,Dewa Santika,perempuan,1972-08-24,089522876714,dewasantika661@instiki.ac.id,Mataram,2023-05-06,unknown,instagram
+CUST0526,Agus Wijaya,perempuan,2003-08-25,08995106913770,aguswijaya540@instiki.ac.id,Gianyar,2024-09-27,regular,google ads
+CUST0527,Rudi Pertiwi,perempuan,1978-12-24,087978009230,rudipertiwi740@outlook.com,Singaraja,2022-12-17,gold,google ads
+CUST0528,Maya Lestari,laki-laki,1970-01-25,083467161044,mayalestari153@yahoo.com,Kab. Karangasem,2024-03-14,silver,tiktok
+CUST0529,Gede Asana,perempuan,1994-07-15,0841117476979,gedeasana771@yahoo.com,Gianyar ,2025-11-11,platinum,instagram
+CUST0530,Eka Utama,unknown,1976-08-21,082766130691,ekautama898@outlook.com,Tabanan,2024-09-14,platinum,website
+CUST0531,Gede Utama,laki-laki,2006-01-26,0887241195537,gedeutama954@yahoo.com,Karangasem,2025-02-28,silver,tiktok
+CUST0532,Nanda Sukma,laki-laki,1995-04-18,084802126932,nandasukma507@outlook.com,Singaraja,2021-11-28,regular,walk-in
+CUST0533, Ayu Putra  ,laki-laki,1990-08-19,08693412418241,ayuputra937@instiki.ac.id,Klungkung,2023-01-14,silver,instagram
+CUST0534,Sinta Putra,unknown,1970-08-06,081079741042,sintaputra434@gmail.com,Bangli,2025-04-13,silver,instagram
+CUST0535,Sari Pertiwi,laki-laki,1990-03-04,0844201016824,unknown,Klungkung,2022-02-13,unknown,referral
+CUST0536,Eka Asana,perempuan,1901-01-01,0860014449072,ekaasana875gmail.com,bangli,2023-12-11,regular,unknown
+CUST0537,Rina Lestari,laki-laki,1967-10-10,086156835243,rinalestari663@instiki.ac.id,Kab. Badung,2023-10-25,regular,ig ads
+CUST0538,Putu Putra,laki-laki,1976-04-24, 08828891204981 ,putuputra706@outlook.com,Klungkung,2023-06-14,regular,referral
+CUST0539,Nina Wijaya,laki-laki,2004-10-17,08855260805325,ninawijaya610@instiki.ac.id,Mataram,2025-03-18,gold,google ads
+CUST0540,Bayu Suryani,perempuan,1965-09-06,088305060186,bayusuryani64@gmail.com,Tabanan,2026-03-25,non-member,google ads
+CUST0541,Agus Utama,laki-laki,1995-11-21,08430861286533,,gianyar,2026-03-21,non-member,tiktok
+CUST0542,Rama Wirawan,perempuan,2004-07-13,084133195262,ramawirawan560@yahoo.com,Denpasar,2022-08-03,platinum,referral
+CUST0543,Citra Pertiwi,perempuan,1973-05-13,08602-2857-737,citrapertiwi492@yahoo.com,Mataram,2023-06-12,platinum,instagram
+CUST0544,Dian Wibawa,perempuan,1967-11-05,0874264686274,dianwibawa570@gmail.com,Tabanan,2022-05-25,unknown,google ads
+CUST0545,Citra Kusuma,laki-laki,2005-01-18,0825978696956,citrakusuma555@gmail.com,Gianyar,2024-01-25,platinum,unknown
+CUST0546,Agus Mahendra,laki-laki,1970-06-11,08187929801447,agusmahendra603@outlook.com,mataram,2022-10-02,non-member,walk-in
+CUST0547,Eka Asana,perempuan,1988-10-02,0855123387754,ekaasana389gmail.com,Tabanan,2022-11-03,regular,tiktok
+CUST0548,Rina Wibawa,laki-laki,1986-09-01,08801837878147,rinawibawa585@instiki.ac.id,klungkung,2023-06-27,gold,walk-in
+CUST0549,Citra Wibawa,perempuan,,087631170395,citrawibawa987@instiki.ac.id,Denpasar,2021-12-25,non-member,instagram
+CUST0550,Bayu Pertiwi,laki-laki,2000-03-07,089217786411,bayupertiwi896@gmail.com,Buleleng,2023-10-10,platinum,ig ads
+CUST0551,Sari Kencana,laki-laki,1968-08-18,08575837906433,sarikencana359@yahoo.com,Bangli,2023-12-27,gold,walk-in
+CUST0552,Kadek Asana,unknown,1993-05-25,0872267408531,kadekasana551@instiki.ac.id,BADUNG,2024-12-31,regular,google ads
+CUST0553,Dwi Utama,perempuan,1986-12-21,082832309761,dwiutama200@gmail.com,BADUNG,2022-06-07,regular,google ads
+CUST0554,Sari Lestari,laki-laki,1988-05-09,0862750678625,sarilestari438@gmail.com,BANGLI,2024-10-04,regular,google ads
+CUST0555,Bayu Pertiwi,perempuan,2003-01-10,0830075732298,bayupertiwi323@instiki.ac.id,Bangli,2025-12-22,gold,google ads
+CUST0556,Komang Saputra,laki-laki,1966-07-27,08911802806341,komangsaputra161@yahoo.com,Badung,2023-10-21,unknown,instagram
+CUST0557,Made Mahendra,perempuan,1983-01-24,087277513493,mademahendra241@outlook.com,Mataram,2021-10-07,regular,ig ads
+CUST0558,NANDA LESTARI,perempuan,1986-12-19,0840069200892,nandalestari389@instiki.ac.id,Bangli,2022-07-26,gold,google ads
+CUST0559,Indra Wirawan,laki-laki,1988-09-25,08543402458549,indrawirawan200@instiki.ac.id,Klungkung,2021-01-31,silver,website
+CUST0560,Ketut Permana,perempuan,1989-01-23,0849558330879,ketutpermana609@yahoo.com,Bangli,2023-07-20,silver,ig ads
+CUST0561,Rina Saputra,unknown,1970-11-24,08526594119354,rinasaputra142@instiki.ac.id,Mataram,2024-12-17,regular,website
+CUST0562,Kadek Yudistira,unknown,1967-06-14,08590627320182,kadekyudistira799@,Gianyar,2023-09-23,gold,google ads
+CUST0563,Adi Sukma,perempuan,1998-03-06,08973-4035-69059,adisukma706@outlook.com,Klungkung,2026-04-21,silver,google ads
+CUST0564,Made Sukma,laki-laki,1993-01-27,08092790575328,madesukma584@yahoo.com,bangli,2025-08-01,non-member,unknown
+CUST0565,Tika Wibawa,laki-laki,1995-02-14,088809702035,tikawibawa857@gmail.com,Tabanan,2022-07-26,gold,google ads
+CUST0566,Dewa Permana,unknown,1980-06-28,087452722513,dewapermana941@yahoo.com,Klungkung,2025-12-10,regular,instagram
+CUST0567,Ayu Santika,laki-laki,1982-12-02,085700993063,ayusantika403@outlook.com,mataram,2023-06-29,platinum,google ads
+CUST0568,Agus Pertiwi,perempuan,1966-03-11,084693929698,aguspertiwi825@outlook.com,Badung,2024-11-07,gold,unknown
+CUST0569,Adi Lestari,perempuan,1968-02-11,08654834080411,adilestari114@outlook.com,Denpasar,2024-12-03,gold,instagram
+CUST0570,Ayu Pratama,laki-laki,2004-04-10,084567056999,ayupratama792@gmail.com,Badung,2024-10-19,gold,google ads
+CUST0571,Nanda Permana,laki-laki,1988-03-07,08057406242679,nandapermana35@gmail.com,Tabanan,2021-04-04,regular,referral
+CUST0572,TIKA PUTRA,unknown,1989-03-11,0828115101971,tikaputra336@gmail.com,Karangasem,2023-07-28,silver,google ads
+CUST0573,Bayu Sukma,perempuan,1967-06-08,0832192699479,bayusukma6@instiki.ac.id,Denpasar,2025-09-15,unknown,website
+CUST0574,Made Lestari,perempuan,1984-03-13,088135044050,madelestari48@yahoo.com,Gianyar,2023-05-18,gold,walk-in
+CUST0575,Adi Lestari,laki-laki,1971-11-26,0876547523505,adilestari623@yahoo.com,Mataram,2021-12-11,unknown,tiktok
+CUST0576,Budi Yudistira,laki-laki,1986-04-16,08415388691740,budiyudistira548@yahoo.com,Kab. Badung,2025-03-17,gold,walk-in
+CUST0577,Ayu Kusuma,laki-laki,2006-04-24,08016002096217,ayukusuma135@gmail.com,Gianyar,2022-07-25,gold,google ads
+CUST0578,Ayu Asana,unknown,1968-07-09,0843905100154,ayuasana406gmail.com,Tabanan,2025-12-21,silver,ig ads
+CUST0579,Tika Lestari,perempuan,1972-01-09,089400489493,tikalestari254@outlook.com,Denpasar,2022-03-23,regular,instagram
+CUST0580,Nanda Asana,laki-laki,1988-06-02,0831377533611,nandaasana311@outlook.com,Bangli,2023-03-18,non-member,google ads
+CUST0581,Nyoman Dewi,perempuan,1986-11-18,085499679123,nyomandewi713@outlook.com,Gianyar,2026-02-27,non-member,referral
+CUST0582,Rina Putra,perempuan,1983-08-06,089060736409,rinaputra911@outlook.com,Mataram,2026-05-26,non-member,unknown
+CUST0583,Rina Suryani,perempuan,1982-12-25,0839559022033,rinasuryani966@outlook.com,Singaraja,2025-01-15,gold,unknown
+CUST0584,Rudi Wijaya,unknown,2003-03-11,080822751118,rudiwijaya806@outlook.com,Kab. Klungkung,2023-03-29,platinum,walk-in
+CUST0585,Eka Saputra,unknown,1978-12-26,08906745319074,ekasaputra58@instiki.ac.id,Gianyar,2022-09-25,gold,tiktok
+CUST0586,Gede Lestari,perempuan,1994-05-09,08057882445431,unknown,Klungkung,2025-06-22,regular,instagram
+CUST0587,Maya Asana,perempuan,1966-06-11,0814814625772,mayaasana665@,Karangasem,2021-05-09,silver,ig ads
+CUST0588,Dewa Saputra,perempuan,1974-09-25,0873793862216,dewasaputra401@yahoo.com,Denpasar,2022-12-20,platinum,google ads
+CUST0589,Adi Mahendra,laki-laki,1979-06-08,089545349788,adimahendra133@yahoo.com,Gianyar,2024-11-21,gold,instagram
+CUST0590,Putu Yudistira,laki-laki,1970-08-22,0824219999117,putuyudistira813@instiki.ac.id,Mataram,2022-01-10,regular,referral
+CUST0591,Sinta Kencana,unknown,2005-03-06,0826928747065,sintakencana752@outlook.com,Karangasem,2024-11-04,unknown,referral
+CUST0592,Adi Adnyana,laki-laki,1984-02-21,0865235763324,adiadnyana576@outlook.com,Tabanan,2024-02-19,silver,tiktok
+CUST0593,Sari Wijaya,laki-laki,1969-10-25,08395448088019,sariwijaya941@outlook.com,Badung,2021-05-28,unknown,google ads
+CUST0594,Komang Mahendra,laki-laki,1992-10-13,no hp belum ada,komangmahendra474@instiki.ac.id,Badung,2022-05-14,platinum,walk-in
+CUST0595,Dewa Saputra,laki-laki,1986-05-07,0887439549470,dewasaputra32@outlook.com,Klungkung,2023-02-22,non-member,referral
+CUST0596,Dian Utama,perempuan,1984-02-14,0804364079569,dianutama836@yahoo.com,Bangli,2023-07-11,gold,tiktok
+CUST0597,Putu Santika,perempuan,1994-12-01,0829869655339,putusantika184@outlook.com,Bangli,2024-04-30,regular,website
+CUST0598,Gede Putra,perempuan,1984-10-04,08428825665103,gedeputra406@yahoo.com,Klungkung,2021-05-30,unknown,walk-in
+CUST0599,Lina Pertiwi,perempuan,1980-03-04,088743832743,linapertiwi991@gmail.com,Mataram,2021-07-24,gold,instagram
+CUST0600,Wayan Kusuma,perempuan,1969-03-24,081174885515,wayankusuma626@yahoo.com,Denpasar,2023-02-21,regular,google ads
+CUST0601,Nanda Kencana,perempuan,1988-10-09,0802814970232,nandakencana194@outlook.com,Badung,2022-06-19,silver,instagram
+CUST0602,Citra Kencana,perempuan,1990-09-27,085279180648,citrakencana29@gmail.com,singaraja,2024-10-13,regular,referral
+CUST0603,Ayu Asana,perempuan,1988-01-06,081196211492,ayuasana166@outlook.com,Karangasem,2025-09-06,platinum,walk-in
+CUST0604,Agus Wijaya,unknown,1992-08-12,0827162099752,aguswijaya956@gmail.com,Singaraja,2026-01-20,platinum,referral
+CUST0605,Ayu Asana,perempuan,2002-12-26,088087928471,ayuasana940@gmail.com,Gianyar,2026-04-23,unknown,website
+CUST0606,Kadek Wirawan,unknown,1976-05-02,08415913097335,kadekwirawan396@outlook.com,Bangli,2025-11-01,gold,walk-in
+CUST0607,Agus Kencana,laki-laki,1971-03-03,08496688408206,aguskencana89@gmail.com,tabanan,2022-01-17,regular,website
+CUST0608,Gede Saputra,perempuan,1996-07-24,083338568117,gedesaputra261@yahoo.com,Karangasem,2021-10-19,platinum,referral
+CUST0609,Rama Pratama,perempuan,1997-10-19,08607374271461,unknown,Singaraja,2023-10-20,non-member,walk-in
+CUST0610,Nanda Adnyana,laki-laki,1987-10-05,08371513894053,nandaadnyana18@instiki.ac.id,Singaraja,2021-11-24,platinum,instagram
+CUST0611,Lina Wibawa,laki-laki,1976-01-14,082167025871,linawibawa387@gmail.com,Gianyar,2022-08-31,silver,tiktok
+CUST0612,Gede Mahendra,perempuan,1988-09-05,no hp belum ada,gedemahendra891@instiki.ac.id,Karangasem,2021-08-19,platinum,website
+CUST0613,Lina Utama,perempuan,1984-12-04,08981106012292,linautama611@instiki.ac.id,Bangli,2025-03-14,silver,google ads
+CUST0614,Komang Wibawa,perempuan,1982-10-23,-,komangwibawa540@gmail.com,Singaraja,2024-06-09,regular,walk-in
+CUST0615,Sinta Pratama,perempuan,1991-10-06,0898158858682,sintapratama676@gmail.com,Tabanan,2021-11-28,silver,google ads
+CUST0616,Rama Yudistira,unknown,1990-03-13,08519716872846,ramayudistira466@gmail.com,Badung,2025-04-22,gold,instagram
+CUST0617,Dian Utama,unknown,2005-12-12,08169196355526,dianutama846gmail.com,Singaraja,2025-03-28,regular,tiktok
+CUST0618,Sari Utama,laki-laki,1987-10-27,083224677856,sariutama97@yahoo.com,Bangli,2024-06-06,gold,unknown
+CUST0619,Made Suryani,laki-laki,2000-01-18,08229165342856,madesuryani801@instiki.ac.id,Kab. Klungkung,2021-02-14,silver,instagram
+CUST0620, Adi Kusuma  ,perempuan,1975-11-21,-,adikusuma528@instiki.ac.id,Mataram,2024-05-23,platinum,instagram
+CUST0621,Yoga Yudistira,unknown,1995-05-27,0879026774585,yogayudistira876@gmail.com,Klungkung,2025-02-18,gold,instagram
+CUST0622,Nyoman Kencana,perempuan,1983-07-15,08446017481293,nyomankencana584@gmail.com,Mataram,2024-01-14,regular,instagram
+CUST0623,Eka Yudistira,perempuan,1988-03-10,0881971810296,ekayudistira963@gmail.com,Karangasem,2026-02-21,regular,ig ads
+CUST0624,Wayan Yudistira,unknown,2003-04-20,084013317850,wayanyudistira448@outlook.com,Bangli,2023-02-02,silver,google ads
+CUST0625,Putu Asana,perempuan,1992-05-18,081618181154,putuasana658@yahoo.com,Singaraja,2021-11-18,regular,website
+CUST0626,Tika Sukma,perempuan,1993-08-10,0887828815794,tikasukma276@instiki.ac.id,Mataram,2022-06-14,platinum,instagram
+CUST0627,RUDI YUDISTIRA,perempuan,1978-07-03,084045190744,rudiyudistira895@gmail.com,Kota Singaraja,2023-12-22,silver,website
+CUST0628,Citra Mahendra,laki-laki,1985-12-08,082847431850,citramahendra495@gmail.com,Singaraja,2022-03-12,non-member,tiktok
+CUST0629,Rama Utama,laki-laki,1986-01-20,085529717545,ramautama602@gmail.com,Klungkung,2026-06-13,regular,instagram
+CUST0630,Indra Pertiwi,laki-laki,2004-12-15,0865715151074,indrapertiwi597@outlook.com,Mataram,2026-01-20,silver,tiktok
+CUST0631,Dewa Wirawan,laki-laki,1994-01-11,084719911205,dewawirawan769@outlook.com,Mataram,2021-06-17,silver,google ads
+CUST0632,Maya Yudistira,laki-laki,2001-01-27,0895270835774,mayayudistira24@yahoo.com,Singaraja,2022-11-21,gold,walk-in
+CUST0633,Adi Saputra,laki-laki,1970-01-08,0817005878703,adisaputra982@yahoo.com,Bangli,2024-04-12,unknown,walk-in
+CUST0634,Nanda Pertiwi,laki-laki,1973-08-03,08003387906260,nandapertiwi223@outlook.com,Karangasem,2023-04-04,non-member,walk-in
+CUST0635,Sari Permana,perempuan,1983-04-13,088547309253,saripermana980@gmail.com,Gianyar,2023-02-17,non-member,google ads
+CUST0636,Dwi Suryani,laki-laki,1978-06-18, 08504224218822 ,dwisuryani894@outlook.com,Badung ,2026-01-01,gold,walk-in
+CUST0637,Bayu Sukma,laki-laki,2003-11-23,08578738283748,bayusukma942@gmail.com,BANGLI,2024-11-24,regular,instagram
+CUST0638,Kadek Saputra,laki-laki,1982-12-25,085246357224,kadeksaputra849@gmail.com,MATARAM,2025-08-08,regular,unknown
+CUST0639,Dewa Pertiwi,perempuan,1966-03-18,086188673407,dewapertiwi131@instiki.ac.id,Karangasem,2026-06-09,unknown,unknown
+CUST0640,Kadek Kencana,laki-laki,1980-09-21,0854574798521,kadekkencana78@gmail.com,klungkung,2025-05-19,gold,tiktok
+CUST0641,Maya Dewi,perempuan,2004-01-02,no hp belum ada,mayadewi198@outlook.com,Klungkung,2023-12-29,non-member,google ads
+CUST0642,Rina Suryani,laki-laki,1971-08-08,081761028574,rinasuryani140@outlook.com,Kota Denpasar,2021-05-03,gold,google ads
+CUST0643,,laki-laki,1972-10-06,088727911603,rinakusuma561@gmail.com,Kab. Klungkung,2023-10-13,silver,tiktok
+CUST0644,Bayu Kusuma,perempuan,1995-03-13,089404870919,bayukusuma632@gmail.com,Denpasar,2025-06-22,gold,google ads
+CUST0645,Kadek Saputra,perempuan,1999-10-27,08654448961499,kadeksaputra94@yahoo.com,Gianyar,2026-05-11,unknown,referral
+CUST0646,Agus Yudistira,laki-laki,2001-01-16,08979267113255,agusyudistira299@yahoo.com,Tabanan,2021-08-13,regular,google ads
+CUST0647,Bayu Pertiwi,perempuan,,08109022005227,bayupertiwi10@yahoo.com,Tabanan,2022-01-19,silver,unknown
+CUST0648,Kadek Kusuma,perempuan,2002-02-13,08695470073580,kadekkusuma582@yahoo.com,Badung,2021-02-17,non-member,ig ads
+CUST0649,Putu Sukma,laki-laki,2002-09-09,0800836532579,putusukma701@yahoo.com,Bangli,2025-07-30,platinum,referral
+CUST0650,Made Permana,laki-laki,1991-07-01,08244705260179,madepermana458@outlook.com,Denpasar,2022-07-23,gold,walk-in
+CUST0651,Adi Asana,perempuan,1998-06-17,0861392902107,adiasana909@gmail.com,Klungkung,2021-03-10,gold,google ads
+CUST0652,Made Lestari,perempuan,2001-01-10,0840055407719,madelestari682@instiki.ac.id,bangli,2022-12-10,non-member,google ads
+CUST0653,Adi Kusuma,perempuan,1996-12-14,0830868942639,adikusuma446@outlook.com,Gianyar,2021-01-24,regular,website
+CUST0654,Gede Mahendra,perempuan,1987-09-14,08686140348997,gedemahendra86@instiki.ac.id,Tabanan,2022-04-27,regular,google ads
+CUST0655,Rama Wibawa,laki-laki,1982-10-10, 0891554312883 ,ramawibawa485@instiki.ac.id,Singaraja,2025-10-20,non-member,google ads
+CUST0656,Komang Wijaya,unknown,1981-10-24,08686016675012,komangwijaya770@outlook.com,Badung,2025-09-24,regular,walk-in
+CUST0657,Rudi Pertiwi,perempuan,1998-05-19,0888911836281,rudipertiwi821@instiki.ac.id,Klungkung,2023-12-18,non-member,instagram
+CUST0658,Eka Pratama,perempuan,1971-12-24,0855690800298,ekapratama658@instiki.ac.id,mataram,2021-10-19,silver,unknown
+CUST0659,Eka Sukma,unknown,1989-03-25,0806868330124,ekasukma963@outlook.com,mataram,2024-07-14,silver,instagram
+CUST0660,Sinta Pertiwi,perempuan,1965-08-05,084557481257,sintapertiwi799@instiki.ac.id,Gianyar,2023-12-07,unknown,ig ads
+CUST0661,Dewa Adnyana,laki-laki,1991-09-28,0874901281723,dewaadnyana109@gmail.com,Mataram,2023-07-06,regular,instagram
+CUST0662,Sinta Permana,perempuan,1995-01-13,08893781378883,sintapermana821@instiki.ac.id,Bangli,2024-09-26,gold,instagram
+CUST0663,Indra Kusuma,laki-laki,1978-12-24,0852097688321,indrakusuma712@gmail.com,Mataram,2025-10-04,gold,google ads
+CUST0664,Budi Putra,unknown,1986-04-10,0829485493237,budiputra564@gmail.com,Klungkung,2024-06-12,silver,ig ads
+CUST0665,Nina Saputra,unknown,2001-08-17,+628842317479744,ninasaputra101@outlook.com,Karangasem,2025-04-16,regular,ig ads
+CUST0666,Agus Saputra,perempuan,2006-08-18,08014885341053,agussaputra657@yahoo.com,Mataram,2025-03-26,non-member,tiktok
+CUST0667,Sinta Pertiwi,perempuan,1991-07-09,088792594631,sintapertiwi140@gmail.com,Gianyar,2023-07-08,unknown,unknown
+CUST0668,Nina Kusuma,unknown,2002-11-08,-,ninakusuma181@gmail.com,Denpasar,2023-03-17,gold,instagram
+CUST0669,Rudi Wirawan,perempuan,1987-05-06,088487171716,rudiwirawan447@gmail.com,Singaraja,2022-11-26,silver,ig ads
+CUST0670,Eka Wirawan,laki-laki,1975-01-25,0852398905818,ekawirawan302@yahoo.com,Singaraja,2023-05-17,regular,google ads
+CUST0671,Ketut Utama,unknown,1992-01-09,0894786921181,ketututama890@gmail.com,Klungkung,2021-05-05,platinum,google ads
+CUST0672,Ketut Kencana,perempuan,1980-09-01,081378516724,ketutkencana553@yahoo.com,Kota Singaraja,2026-06-28,silver,tiktok
+CUST0673,Maya Utama,perempuan,2001-07-02,085395275075,mayautama129@instiki.ac.id,Badung,2022-09-04,regular,instagram
+CUST0674, Indra Wibawa  ,perempuan,1999-01-22,089798202502,indrawibawa733@gmail.com,Karangasem,2021-04-02,platinum,walk-in
+CUST0675,Ketut Putra,laki-laki,1988-11-26,0827608588276,ketutputra340@outlook.com,Denpasar,2025-07-17,gold,referral
+CUST0676,Nanda Lestari,unknown,1999-01-12,088077396691,nandalestari578@yahoo.com,BANGLI,2025-07-21,silver,ig ads
+CUST0677, Nyoman Lestari  ,unknown,2003-05-21,087037149418,nyomanlestari96@yahoo.com,Karangasem,2022-01-09,non-member,google ads
+CUST0678,Citra Pratama,laki-laki,1979-01-01,081706833271,citrapratama585@yahoo.com,Gianyar,2023-07-08,platinum,instagram
+CUST0679,Dian Kencana,laki-laki,2003-03-12,0866751190740,diankencana710@outlook.com,Singaraja,2023-08-13,platinum,walk-in
+CUST0680,Bayu Kencana,laki-laki,1987-10-02,08357758593471,bayukencana170@outlook.com,Gianyar,2021-07-15,non-member,ig ads
+CUST0681,Sari Mahendra,perempuan,1985-12-12,,sarimahendra83@instiki.ac.id,Gianyar,2024-07-29,gold,walk-in
+CUST0682,Wayan Kencana,perempuan,1965-10-23,,wayankencana671@instiki.ac.id,Kab. Badung,2025-06-02,gold,tiktok
+CUST0683,Made Wijaya,perempuan,1965-12-02,0849780983259,madewijaya430@gmail.com,singaraja,2025-10-12,gold,walk-in
+CUST0684,Agus Wibawa,perempuan,1972-04-28,0879297328174,aguswibawa908@yahoo.com,Badung,2024-10-10,non-member,google ads
+CUST0685,Rama Sukma,unknown,1981-10-10,08500865160154,ramasukma185@gmail.com,Bangli,2025-06-07,unknown,tiktok
+CUST0686,Eka Santika,unknown,2001-05-15,0881506157269,ekasantika584@gmail.com,karangasem,2023-03-08,gold,website
+CUST0687,Ketut Wijaya,laki-laki,2002-10-01,08867-2495-2433,ketutwijaya856@gmail.com,Klungkung,2022-10-20,gold,instagram
+CUST0688,Tika Suryani,perempuan,1979-07-18,08591465173048,tikasuryani947@gmail.com,Bangli,2025-03-27,gold,instagram
+CUST0689,Ayu Santika,perempuan,1993-05-14,0847951748452,ayusantika607@yahoo.com,Bangli,2022-05-23,unknown,google ads
+CUST0690,Rina Dewi,perempuan,1967-07-16,08687908768865,rinadewi770@yahoo.com,Bangli,2024-05-09,regular,referral
+CUST0691,Eka Wijaya,laki-laki,1993-01-14,08801857566551,ekawijaya401@yahoo.com,Mataram,2025-01-21,gold,walk-in
+CUST0692,Agus Wijaya,laki-laki,1999-07-27, 08659286236661 ,aguswijaya851@outlook.com,Tabanan,2021-01-13,unknown,instagram
+CUST0693,Made Wirawan,laki-laki,1965-06-09,0862018674545,madewirawan622@yahoo.com,Gianyar,2022-01-24,non-member,referral
+CUST0694,Rina Pertiwi,perempuan,1968-02-13,08531404994240,rinapertiwi667@outlook.com,Badung ,2026-01-24,silver,ig ads
+CUST0695,Rudi Lestari,unknown,2006-05-27,08991660409678,rudilestari307@outlook.com,Gianyar,2021-12-23,unknown,instagram
+CUST0696,Sinta Sukma,perempuan,2004-02-15,0828366358401,sintasukma59@yahoo.com,Denpasar,2022-05-07,gold,referral
+CUST0697,Dewa Wibawa,perempuan,1974-04-15,082370923176,,karangasem,2026-04-07,non-member,referral
+CUST0698,Citra Yudistira,laki-laki,1982-11-01,08137445274992,citrayudistira995@yahoo.com,BADUNG,2025-05-15,non-member,referral
+CUST0699,Sari Kencana,perempuan,1976-03-24,08133995413658,sarikencana52@outlook.com,Gianyar,2026-06-06,platinum,walk-in
+CUST0700,Gede Adnyana,laki-laki,1994-12-16,08158262367951,gedeadnyana462@yahoo.com,Mataram,2023-11-21,regular,referral
+CUST0701,Nanda Utama,perempuan,1969-05-24,no hp belum ada,nandautama668@yahoo.com,Singaraja,2025-03-10,gold,referral
+CUST0702,Dwi Asana,unknown,1979-01-19,08495979909358,dwiasana955@instiki.ac.id,Kab. Karangasem,2022-11-21,regular,ig ads
+CUST0703,,perempuan,1974-11-24,0811201634044,kadekpertiwi658@outlook.com,Bangli,2023-09-11,gold,instagram
+CUST0704,Indra Kencana,perempuan,1974-12-11,08788-3826-7407,indrakencana854@gmail.com,Badung,2021-04-03,gold,google ads
+CUST0705,Citra Adnyana,unknown,2003-02-26,0869153239085,citraadnyana483@gmail.com,Denpasar,2025-03-31,silver,google ads
+CUST0706,Nyoman Kusuma,perempuan,1988-04-20,,nyomankusuma683@gmail.com,Singaraja,2024-10-02,non-member,instagram
+CUST0707,Putu Pertiwi,laki-laki,1990-11-09,08609246873429,putupertiwi644@gmail.com,Denpasar,2024-02-10,regular,instagram
+CUST0708,Rama Sukma,perempuan,1967-09-24,08657682206983,ramasukma989@instiki.ac.id,mataram,2023-09-26,gold,google ads
+CUST0709,Nina Utama,perempuan,2003-11-13,0829649324678,ninautama34@outlook.com,Gianyar,2021-08-17,gold,walk-in
+CUST0710,Wayan Utama,unknown,1986-12-08,0813730207050,wayanutama591@outlook.com,Badung,2024-03-18,unknown,instagram
+CUST0711,Rudi Utama,laki-laki,1990-04-02,086486502011,rudiutama406@instiki.ac.id,Bangli,2021-04-17,regular,tiktok
+CUST0712,Dwi Kusuma,perempuan,1994-06-19,080741938423,dwikusuma479@outlook.com,Denpasar,2025-04-21,gold,instagram
+CUST0713,Dwi Mahendra,laki-laki,1997-02-04,0852823911731,dwimahendra571@gmail.com,Mataram,2022-04-07,non-member,instagram
+CUST0714,Kadek Wibawa,perempuan,1966-08-01,081705031046,kadekwibawa304@instiki.ac.id,Bangli,2023-05-17,silver,website
+CUST0715,Rudi Suryani,laki-laki,1981-05-03,0873086940719,rudisuryani215@yahoo.com,Kab. Karangasem,2022-01-03,non-member,instagram
+CUST0716,Tika Utama,perempuan,1972-09-08,08934799688028,tikautama200@outlook.com,Klungkung,2023-03-07,gold,tiktok
+CUST0717,Eka Adnyana,perempuan,1974-12-23,0821512138938,ekaadnyana619@instiki.ac.id,Karangasem,2025-08-01,unknown,ig ads
+CUST0718,Putu Yudistira,laki-laki,1973-04-22,085222665806,putuyudistira187@gmail.com,Gianyar,2021-04-06,silver,website
+CUST0719,Komang Utama,laki-laki,1992-10-23,0892174679442,komangutama624@gmail.com,Karangasem,2022-10-25,regular,instagram
+CUST0720,GEDE ADNYANA,laki-laki,1978-09-12,0812704771406,gedeadnyana54@yahoo.com,Klungkung,2021-01-08,gold,google ads
+CUST0721,Eka Asana,unknown,1992-03-01,08884924052562,ekaasana863@gmail.com,Singaraja,2025-09-21,unknown,unknown
+CUST0722,,laki-laki,1997-07-02,081482179231,mayawirawan604@outlook.com,Kab. Klungkung,2026-02-15,silver,google ads
+CUST0723, Sinta Santika  ,perempuan,1969-03-22,08973418637760,sintasantika462@instiki.ac.id,Klungkung,2024-12-04,gold,tiktok
+CUST0724,Lina Yudistira,perempuan,1999-05-03,08644959937344,linayudistira398@gmail.com,Mataram,2024-09-08,non-member,walk-in
+CUST0725,Putu Pratama,laki-laki,1974-04-13,0840433459365,putupratama824@gmail.com,Mataram,2023-06-30,gold,ig ads
+CUST0726, Nyoman Adnyana  ,laki-laki,1989-09-15,0832112305690,nyomanadnyana346@instiki.ac.id,Gianyar,2021-04-18,platinum,google ads
+CUST0727,Eka Pratama,laki-laki,1995-01-24,0812600675729,ekapratama66@,Mataram,2022-10-14,silver,walk-in
+CUST0728,Bayu Wibawa,perempuan,2003-08-28,0832030273625,bayuwibawa865@instiki.ac.id,Denpasar,2023-09-02,unknown,walk-in
+CUST0729,Rama Santika,laki-laki,1967-03-22,088935915684,ramasantika443@gmail.com,Denpasar,2024-01-29,platinum,google ads
+CUST0730,Yoga Suryani,perempuan,1988-10-12,08510578368682,yogasuryani979@gmail.com,Singaraja,2023-08-01,platinum,tiktok
+CUST0731,Adi Permana,laki-laki,1982-03-15,08048299008970,adipermana431@instiki.ac.id,Bangli,2024-06-29,gold,instagram
+CUST0732,Bayu Mahendra,perempuan,1966-07-05,08901148077932,bayumahendra242@yahoo.com,Karangasem,2025-09-09,unknown,instagram
+CUST0733,Nyoman Suryani,perempuan,1981-02-21,08568-7405-36535,nyomansuryani811@instiki.ac.id,Mataram,2024-12-11,non-member,google ads
+CUST0734,Sinta Pertiwi,perempuan,1974-01-22,08766308515753,sintapertiwi491@instiki.ac.id,Klungkung,2021-02-16,gold,instagram
+CUST0735,Adi Utama,perempuan,2003-01-28,083622768664,adiutama122@gmail.com,singaraja,2026-06-01,unknown,google ads
+CUST0736,Nina Putra,perempuan,1993-01-26,081366749365,ninaputra499@instiki.ac.id,Mataram,2022-12-27,platinum,google ads
+CUST0737,Nyoman Sukma,laki-laki,1978-02-03,089978154378,nyomansukma319@gmail.com,Klungkung,2024-01-06,regular,unknown
+CUST0738,Dwi Suryani,laki-laki,1979-11-10,0807277420496,dwisuryani824@outlook.com,Singaraja,2021-10-19,platinum,google ads
+CUST0739,Sari Suryani,unknown,1974-11-15,085059669210,sarisuryani240@gmail.com,Singaraja,2026-02-07,silver,google ads
+CUST0740,Sinta Putra,perempuan,1994-04-10,08632062991000,sintaputra299@instiki.ac.id,Klungkung,2021-02-19,non-member,unknown
+CUST0741,Rama Saputra,laki-laki,1982-11-16,0827188526229,ramasaputra396@gmail.com,Klungkung,2025-09-12,gold,instagram
+CUST0742,Citra Lestari,laki-laki,1989-08-15,082891816925,citralestari127@instiki.ac.id,Bangli,2023-05-02,non-member,google ads
+CUST0743, Dian Permana  ,perempuan,1993-10-03,08128033381881,dianpermana336@yahoo.com,Bangli,2023-08-30,gold,instagram
+CUST0744,Gede Utama,laki-laki,2002-03-21,080999501837,gedeutama188@instiki.ac.id,Karangasem,2022-12-31,regular,referral
+CUST0745,Rama Yudistira,perempuan,1999-04-19,08706281027455,ramayudistira1@outlook.com,Klungkung,2023-12-29,regular,referral
+CUST0746,Wayan Putra,perempuan,1971-09-07,080200024469,wayanputra54@outlook.com,Kab. Karangasem,2023-05-21,regular,unknown
+CUST0747,Rina Wibawa,laki-laki,1968-07-21,08091700109436,rinawibawa562@gmail.com,Mataram,2023-07-20,regular,website
+CUST0748,Ketut Mahendra,laki-laki,1974-01-13,080842851820,,Gianyar,2025-06-03,gold,tiktok
+CUST0749, Sari Utama  ,laki-laki,2004-01-28,082113971728,sariutama78@gmail.com,Denpasar,2026-05-22,gold,walk-in
+CUST0750,Budi Mahendra,perempuan,1992-01-06,084466826561,budimahendra271@instiki.ac.id,Mataram,2023-06-26,non-member,google ads
+CUST0751,Budi Utama,perempuan,1969-05-16,08941492453249,budiutama783@instiki.ac.id,Gianyar,2025-10-01,non-member,website
+CUST0752,Dewa Yudistira,perempuan,1991-03-25,0845230686416,dewayudistira650@outlook.com,Karangasem,2026-03-12,platinum,referral
+CUST0753,Rudi Wibawa,perempuan,1971-07-24,08700865185140,rudiwibawa552@yahoo.com,Karangasem,2023-04-26,non-member,instagram
+CUST0754,Indra Pratama,perempuan,1992-08-18,089931774168,indrapratama926@gmail.com,Gianyar,2024-06-10,gold,instagram
+CUST0755,Sari Utama,laki-laki,1971-08-05,08167324646482,unknown,Klungkung,2024-05-09,regular,google ads
+CUST0756,Ketut Permana,unknown,1990-08-12,0829448927285,ketutpermana582@outlook.com,Badung,2021-08-21,silver,instagram
+CUST0757,Ayu Wijaya,perempuan,1971-07-01,088698058441,ayuwijaya999@outlook.com,Tabanan,2021-07-06,silver,unknown
+CUST0758,Wayan Asana,perempuan,1981-09-24,080049089093,wayanasana957@outlook.com,TABANAN,2022-02-15,silver,ig ads
+CUST0759,,laki-laki,1966-03-10,0801582146769,ninasaputra928@instiki.ac.id,Gianyar,2025-10-02,unknown,instagram
+CUST0760,Dewa Wirawan,perempuan,1970-01-21,0816120703346,dewawirawan512@outlook.com,Bangli,2026-05-29,silver,instagram
+CUST0761,Rina Lestari,perempuan,1996-12-10,0855659332592,,karangasem,2024-09-05,gold,instagram
+CUST0762,Dewa Permana,perempuan,1974-03-15,0803000299129,dewapermana654@gmail.com,Bangli,2025-12-21,non-member,tiktok
+CUST0763, Agus Saputra  ,unknown,1991-07-18,08141513712515,agussaputra614@gmail.com,Mataram,2024-07-30,unknown,website
+CUST0764,Dewa Permana,perempuan,1967-01-09,0881126893374,dewapermana95@gmail.com,mataram,2022-09-01,gold,instagram
+CUST0765,Wayan Saputra,laki-laki,1996-02-09,086973368177,wayansaputra614@instiki.ac.id,bangli,2023-01-07,unknown,google ads
+CUST0766,Wayan Asana,perempuan,1997-11-18,08962576086949,wayanasana949@,Singaraja,2024-08-06,non-member,unknown
+CUST0767,Maya Santika,unknown,1996-06-19,08049502858437,mayasantika586@outlook.com,Karangasem,2026-02-17,platinum,walk-in
+CUST0768,Sari Suryani,laki-laki,1974-08-14,083651761632,sarisuryani96@yahoo.com,Klungkung,2022-10-14,gold,website
+CUST0769,Sinta Mahendra,perempuan,1981-03-07,08328633485014,sintamahendra309@gmail.com,Denpasar,2021-10-16,gold,ig ads
+CUST0770,Putu Asana,laki-laki,1983-06-06,0822914186014,putuasana954@yahoo.com,Tabanan,2024-05-13,gold,instagram
+CUST0771,Agus Yudistira,perempuan,1987-11-08,083987912105,agusyudistira605@yahoo.com,Bangli,2021-09-02,gold,tiktok
+CUST0772,Yoga Kencana,laki-laki,2015-01-01, 08530183724539 ,yogakencana634@yahoo.com,Badung,2024-08-09,gold,walk-in
+CUST0773,Komang Putra,perempuan,1994-08-26,0807693661044,komangputra548@gmail.com,Tabanan,2024-07-09,gold,instagram
+CUST0774, Lina Wibawa  ,perempuan,1975-09-03,+6282636643862,linawibawa842@outlook.com,Kota Singaraja,2024-03-24,gold,unknown
+CUST0775,Budi Pertiwi,laki-laki,1991-04-16,08287-2756-87014,budipertiwi86@gmail.com,Gianyar,2023-01-23,non-member,unknown
+CUST0776,Indra Yudistira,laki-laki,2000-04-26,080028881424,indrayudistira700@instiki.ac.id,Singaraja,2024-09-11,gold,google ads
+CUST0777,Ketut Kusuma,laki-laki,1980-08-27,08424185780410,ketutkusuma375@instiki.ac.id,Singaraja,2026-05-25,non-member,website
+CUST0778,Tika Saputra,perempuan,1991-03-25,08472880538691,tikasaputra459@instiki.ac.id,Karangasem,2025-11-10,unknown,ig ads
+CUST0779,Wayan Permana,laki-laki,1973-06-04,08125899716869,wayanpermana885@outlook.com,Denpasar,2023-08-08,silver,instagram
+CUST0780,Adi Utama,unknown,1973-09-14,no hp belum ada,adiutama206@gmail.com,Singaraja,2024-10-06,non-member,instagram
+CUST0781,Ketut Yudistira,laki-laki,2005-02-23,0885099270816,,Mataram,2025-02-24,platinum,website
+CUST0782,Made Saputra,laki-laki,1995-06-26,08726002335023,madesaputra922@gmail.com,Denpasar,2021-08-13,regular,google ads
+CUST0783,Wayan Suryani,laki-laki,1967-10-21,0884209087646,wayansuryani13@gmail.com,Singaraja,2022-02-08,platinum,ig ads
+CUST0784,Made Saputra,laki-laki,1998-07-04,086108783921,madesaputra88@instiki.ac.id,Bangli,2023-05-19,gold,instagram
+CUST0785,Sinta Permana,perempuan,2002-11-19,08450389448082,sintapermana789@yahoo.com,Gianyar ,2022-05-22,gold,ig ads
+CUST0786,Eka Kencana,laki-laki,1985-02-21,089058909917,ekakencana380@gmail.com,BANGLI,2022-06-07,platinum,google ads
+CUST0787,Dian Adnyana,perempuan,1972-02-25,0817040087216,dianadnyana514@outlook.com,Gianyar,2026-04-30,regular,website
+CUST0788,Tika Suryani,laki-laki,1992-02-22,0874066522207,tikasuryani594@instiki.ac.id,singaraja,2024-06-21,non-member,website
+CUST0789,Dwi Dewi,laki-laki,1970-10-03,0842014619370,dwidewi779@outlook.com,Buleleng,2025-09-12,regular,google ads
+CUST0790,Sari Yudistira,laki-laki,1994-06-20,086154022854,sariyudistira467@yahoo.com,Bangli,2022-06-20,platinum,tiktok
+CUST0791,Made Adnyana,laki-laki,1992-06-05,089410867603,madeadnyana798@yahoo.com,Kab. Tabanan,2023-04-15,non-member,instagram
+CUST0792,Sinta Santika,perempuan,1972-07-21,0889378209000,sintasantika208@gmail.com,Denpasar,2023-10-12,silver,google ads
+CUST0793,Gede Pratama,laki-laki,1999-01-06,08760702244241,gedepratama540@yahoo.com,Badung,2025-08-15,silver,tiktok
+CUST0794,Rudi Wijaya,unknown,2001-05-25,089809696706,rudiwijaya470@outlook.com,Bangli,2025-04-08,unknown,unknown
+CUST0795,Kadek Yudistira,unknown,1973-11-14,+628184604386594,kadekyudistira621@yahoo.com,Gianyar,2022-09-24,gold,instagram
+CUST0796,Rama Lestari,laki-laki,1975-03-14,08399319685645,ramalestari443@instiki.ac.id,BANGLI,2024-04-27,silver,tiktok
+CUST0797,Dian Suryani,perempuan,1996-07-10,089927193455,diansuryani26@yahoo.com,Singaraja,2024-05-20,gold,instagram
+CUST0798,Sinta Yudistira,laki-laki,1984-09-14,08719583402011,sintayudistira41@gmail.com,Kab. Badung,2025-09-20,regular,google ads
+CUST0799,Maya Sukma,perempuan,1966-07-22,088601074198,mayasukma659@outlook.com,Bangli,2025-03-25,non-member,tiktok
+CUST0800,Sari Putra,laki-laki,1983-01-23,0836596927542,sariputra829@outlook.com,Singaraja,2024-07-24,gold,walk-in
+CUST_DUP25,Agus Saputra,perempuan,1983-09-23,089588274958,agussaputra280@instiki.ac.id,Badung,2026-03-26,unknown,tiktok
+CUST_DUP150,Rina Wibawa,laki-laki,1969-01-27,08634650270969,rinawibawa961@yahoo.com,Klungkung,2023-12-08,regular,website
+CUST_DUP400,Kadek Suryani,laki-laki,1996-05-08,08474017879636,kadeksuryani536@gmail.com,Klungkung,2024-12-24,regular,google ads
+CUST_DUP620,Yoga Yudistira,unknown,1995-05-27,0879026774585,yogayudistira876@gmail.com,Klungkung,2025-02-18,gold,instagram

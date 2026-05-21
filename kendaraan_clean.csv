@@ -1,0 +1,250 @@
+vehicle_id,jenis_kendaraan,merk,model,tahun_kendaraan,plat_nomor,transmisi,kapasitas_penumpang,cc,warna,branch_id,tarif_harian,status_kendaraan,tanggal_masuk_armada,odometer_awal
+VEH0001,mobil,Suzuki,XL7,2020,DK 4746 RYQ,matic,6,1500,,CB009,400000.0,disewa,2024-07-27,46050
+VEH0002,motor,Kawasaki,KLX 150,2026,DK 4578 HWS,matic,1,125,silver,CB007,150000.0,tersedia,2021-06-01,45055
+VEH0003,motor,Suzuki,Nex II,2023,DK 5593 XT,matic,1,125,hitam,CB004,65000.0,disewa,2024-08-08,69228
+VEH0004,mobil,Honda,Brio,2018,DK 6753 JR,matic,4,1000,hitam,CB006,750000.0,servis,2023-01-22,78705
+VEH0005,mobil,Mitsubishi,Pajero Sport,2019,DK 2647 DR,matic,7,1500,abu-abu,CB002,550000.0,disewa,2024-06-06,39628
+VEH0006,mobil,Honda,Brio,2024,DK 6735 HYG,manual,7,2000,hitam,CB004,400000.0,tersedia,2026-02-19,17290
+VEH0007,motor,Yamaha,XMAX,2023,DK 9909 KF,matic,2,250,hitam,CB003,75000.0,tersedia,2022-02-22,67341
+VEH0008,motor,Kawasaki,W175,2024,DK 9613 NU,matic,2,125,merah,CB005,65000.0,tersedia,2025-10-02,35676
+VEH0009,motor,Suzuki,Address,2020,DK 1532 SVO,matic,2,175,merah,CB006,65000.0,disewa,2026-12-14,18101
+VEH0010,mobil,Mitsubishi,Xpander,2026,DK 1936 JV,matic,4,2000,silver,CB003,450000.0,tersedia,2026-03-18,36135
+VEH0011,motor,Kawasaki,KLX 150,2025,DK 5673 FCW,matic,2,110,abu-abu,CB001,85000.0,disewa,2024-10-12,16082
+VEH0012,motor,Kawasaki,KLX 150,2018,DK 2879 PKU,matic,1,150,putih,CB011,95000.0,nonaktif,2022-03-17,61015
+VEH0013,motor,Yamaha,Aerox,2025,DK 6279 FLU,matic,1,160,hitam,CB002,,servis,2022-10-17,68874
+VEH0014,mobil,Toyota,Agya,2021,DK 1169 AU,matic,6,1000,biru,CB001,450000.0,tersedia,2024-09-20,45590
+VEH0015,motor,Kawasaki,KLX 150,2016,DK 4370 KRR,manual,1,175,putih,CB010,85000.0,tersedia,2026-12-05,60569
+VEH0016,motor,Yamaha,XMAX,2021,DK 4992 HB,manual,1,110,merah,CB002,150000.0,disewa,2021-02-08,76683
+VEH0017,mobil,Wuling,Air EV,2022,DK 4892 QS,matic,7,1200,hitam,CB001,400000.0,tersedia,2021-08-24,45141
+VEH0018,motor,Honda,Scoopy,2016,DK 2870 GOW,matic,1,250,silver,CB008,95000.0,tersedia,2022-04-15,19434
+VEH0019,mobil,Honda,Mobilio,2025,DK 6638 KCE,matic,7,2400,putih,CB007,350000.0,disewa,2024-08-24,20247
+VEH0020,mobil,Daihatsu,Terios,2022,DK 9911 YJ,matic,5,1200,,CB008,750000.0,tersedia,2022-09-28,67629
+VEH0021,motor,Suzuki,Burgman,2022,DK 3882 LSA,matic,2,110,putih,CB007,85000.0,tersedia,2024-07-25,87078
+VEH0022,motor,Kawasaki,KLX 150,2020,DK 6131 OOP,matic,2,150,hitam,CB007,,disewa,2024-09-18,35320
+VEH0023,mobil,Suzuki,Ignis,2018,DK 2861 MB,matic,6,1200,biru,CB012,350000.0,servis,2021-01-09,24025
+VEH0024,motor,Kawasaki,KLX 150,2017,DK 7561 WM,manual,1,110,abu-abu,CB008,110000.0,tersedia,2024-05-19,86825
+VEH0025,motor,Honda,Scoopy,2021,DK 2555 ZX,matic,2,250,,CB009,95000.0,disewa,2026-11-28,46075
+VEH0026,motor,Kawasaki,W175,2022,DK 7857 PFX,matic,1,155,putih,CB002,125000.0,tersedia,2022-09-28,82329
+VEH0027,mobil,Wuling,Air EV,2017,DK 9089 ERE,manual,4,1500,biru,CB007,950000.0,nonaktif,2021-04-03,74059
+VEH0028,mobil,Toyota,Innova,2021,DK 6454 IK,matic,6,1300,biru,CB009,450000.0,disewa,2025-10-18,21208
+VEH0029,mobil,Daihatsu,Terios,2017,DK 4018 OWQ,matic,7,1200,abu-abu,CB010,450000.0,nonaktif,2024-03-04,28880
+VEH0030,motor,Suzuki,Nex II,2024,DK 6215 CK,matic,1,110,biru,CB005,125000.0,tersedia,2024-10-13,49259
+VEH0031,mobil,Honda,BR-V,2017,DK 8920 IY,matic,4,1800,hitam,CB008,350000.0,nonaktif,2025-02-03,33284
+VEH0032,motor,Yamaha,NMAX,2020,DK 3953 DEE,matic,1,175,abu-abu,CB001,125000.0,tersedia,2026-10-17,35085
+VEH0033,mobil,Suzuki,XL7,2026,dk 1234 ab,matic,4,1000,merah,CB005,300000.0,disewa,2026-01-06,37066
+VEH0034,motor,Honda,Vario 125,2022,DK 1132 CMF,matic,1,175,putih,CB005,85000.0,disewa,2024-01-11,88399
+VEH0035,mobil,Mitsubishi,Xpander,2026,DK 6215 IGT,matic,4,1200,merah,CB004,250000.0,tersedia,2026-03-08,55017
+VEH0036,mobil,Mitsubishi,Pajero Sport,2025,DK 2521 QO,matic,7,1500,hitam,CB005,300000.0,tersedia,2022-05-05,87696
+VEH0037,motor,Yamaha,Mio,2020,DK 9476 YG,matic,1,125,putih,CB011,150000.0,disewa,2025-07-14,38344
+VEH0038,motor,Suzuki,Address,2021,DK 1341 GIV,manual,1,155,silver,CB006,110000.0,disewa,2025-11-17,53918
+VEH0039,mobil,Daihatsu,Sigra,2019,DK 2574 KBL,matic,6,2400,biru,CB006,550000.0,tersedia,2021-10-26,40909
+VEH0040,mobil,Wuling,Confero,2025,,matic,7,2400,hitam,CB009,950000.0,nonaktif,2025-01-03,86425
+VEH0041,motor,Kawasaki,KLX 150,2021,DK 8080 AIO,matic,2,155,hitam,CB007,150000.0,disewa,2021-07-16,39178
+VEH0042,motor,Suzuki,Burgman,2020,DK 1272 UKS,matic,2,160,biru,CB006,65000.0,nonaktif,2023-05-02,39641
+VEH0043,mobil,Mitsubishi,Xpander,2016,DK 6413 ZR,matic,4,2500,silver,CB003,450000.0,disewa,2024-07-24,54334
+VEH0044,motor,Yamaha,Fazzio,2022,DK 1848 FNF,matic,1,160,putih,CB009,150000.0,tersedia,2021-03-15,54462
+VEH0045,motor,Suzuki,Burgman,2021,DK 7161 BFI,matic,2,125,biru,CB009,95000.0,disewa,2024-04-09,41865
+VEH0046,motor,Yamaha,Aerox,2018,DK 4642 LKM,matic,1,160,hitam,CB004,125000.0,nonaktif,2022-02-15,51835
+VEH0047,motor,Yamaha,XMAX,2016,DK 9001 GMU,matic,2,160,abu-abu,CB009,125000.0,disewa,2023-11-08,70855
+VEH0048,mobil,Honda,Brio,2022,DK 8787 AWA,matic,7,2500,hitam,CB009,950000.0,nonaktif,2023-02-10,50971
+VEH0049,motor,Yamaha,NMAX,2016,DK 5550 UJ,matic,1,250,merah,CB010,125000.0,disewa,2026-05-24,37003
+VEH0050,motor,Suzuki,Address,2022,DK 1220 GA,manual,1,250,putih,CB001,95000.0,tersedia,2021-12-08,81665
+VEH0051,motor,Kawasaki,W175,2021,dk 1234 ab,matic,1,110,abu-abu,CB009,125000.0,nonaktif,2024-07-03,89922
+VEH0052,motor,Kawasaki,W175,2021,DK 3181 KZP,manual,1,175,putih,CB002,,servis,2026-03-23,35350
+VEH0053,motor,Honda,Scoopy,2019,DK 9765 EEG,matic,2,250,biru,CB010,125000.0,tersedia,2025-07-13,64122
+VEH0054,motor,Suzuki,Address,2020,DK 1043 IG,matic,2,155,merah,CB003,150000.0,disewa,2022-09-16,51838
+VEH0055,mobil,Suzuki,XL7,2019,DK 4335 BRA,matic,6,2500,silver,CB002,300000.0,disewa,2023-07-25,15293
+VEH0056,motor,Yamaha,NMAX,2025,DK 1948 SRZ,matic,2,160,hitam,CB010,85000.0,servis,2023-09-27,19496
+VEH0057,motor,Honda,ADV 160,2016,DK 1909 YB,manual,1,150,hitam,CB012,110000.0,disewa,2023-03-23,27681
+VEH0058,motor,Yamaha,NMAX,2021,DK 8736 HZ,matic,1,125,hitam,CB003,110000.0,tersedia,2022-04-03,89032
+VEH0059,motor,Yamaha,NMAX,2023,DK 2440 XQ,matic,1,150,hitam,CB009,95000.0,servis,2025-09-10,46007
+VEH0060,mobil,Honda,Mobilio,2018,dk 1234 ab,matic,5,1200,putih,CB007,300000.0,tersedia,2024-02-23,88979
+VEH0061,mobil,Daihatsu,Terios,2022,DK 3063 RQ,matic,7,1200,hitam,CB009,350000.0,disewa,2026-07-27,54998
+VEH0062,motor,Honda,Vario 125,2026,DK 6762 DDQ,matic,1,150,merah,CB011,75000.0,disewa,2021-01-21,40039
+VEH0063,motor,Kawasaki,KLX 150,2020,DK 4051 IZ,manual,2,160,hitam,CB006,65000.0,disewa,2022-11-17,54820
+VEH0064,motor,Honda,PCX,2020,DK 7539 BPG,matic,2,250,silver,CB008,95000.0,nonaktif,2024-12-09,17290
+VEH0065,motor,Kawasaki,W175,2030,DK 4893 FR,matic,2,150,merah,CB010,125000.0,disewa,2025-01-03,30366
+VEH0066,mobil,Suzuki,Ertiga,2019,DK 2986 WNU,matic,5,1000,biru,CB006,250000.0,tersedia,2022-12-19,14623
+VEH0067,mobil,Honda,HR-V,2025,DK 2523 MQV,matic,5,2500,biru,CB006,400000.0,disewa,2026-12-13,77953
+VEH0068,motor,Kawasaki,W175,2018,DK 9762 WE,matic,1,175,hitam,CB006,110000.0,tersedia,2025-04-05,32481
+VEH0069,mobil,Wuling,Confero,2025,DK 5563 UFZ,matic,7,2400,silver,CB007,250000.0,tersedia,2024-06-05,31301
+VEH0070,mobil,Mitsubishi,Xpander,2020,DK 2054 ZKX,matic,6,2500,hitam,CB002,950000.0,nonaktif,2023-02-27,20442
+VEH0071,motor,Kawasaki,W175,2026,DK 6090 PL,matic,2,110,biru,CB007,150000.0,disewa,2021-01-19,51001
+VEH0072,mobil,Toyota,Avanza,2020,DK 3068 TUF,matic,5,2500,merah,CB003,350000.0,nonaktif,2024-07-18,38297
+VEH0073,mobil,Toyota,Agya,2024,,manual,5,1500,hitam,CB001,450000.0,nonaktif,2026-08-04,47768
+VEH0074,mobil,Toyota,Fortuner,2026,DK 3257 DQT,matic,6,2500,abu-abu,CB012,750000.0,tersedia,2025-02-04,25074
+VEH0075,mobil,Wuling,Air EV,2017,DK 6258 OW,matic,4,2000,,CB006,350000.0,servis,2023-05-09,28906
+VEH0076,mobil,Honda,Mobilio,2023,DK 2346 PB,matic,7,1000,silver,CB006,250000.0,tersedia,2022-10-22,44182
+VEH0077,mobil,Suzuki,XL7,2026,DK 8796 LLJ,matic,5,1300,hitam,CB010,550000.0,nonaktif,2021-06-11,85315
+VEH0078,motor,Kawasaki,W175,2022,DK 3862 SV,matic,2,110,hitam,CB010,150000.0,nonaktif,2024-12-08,19752
+VEH0079,motor,Honda,Vario 125,2023,DK 5714 GBX,matic,2,150,,CB004,95000.0,disewa,2022-06-12,70599
+VEH0080,mobil,Wuling,Confero,2026,DK 8661 QI,matic,7,1200,merah,CB006,550000.0,tersedia,2023-06-12,81293
+VEH0081,mobil,Honda,Brio,2024,DK 2926 KG,matic,4,2400,abu-abu,CB005,350000.0,nonaktif,2021-05-01,37980
+VEH0082,motor,Kawasaki,W175,2021,DK-INVALID,manual,1,150,silver,CB012,110000.0,disewa,2024-01-04,30029
+VEH0083,mobil,Wuling,Air EV,2023,DK 5418 ML,manual,4,2500,silver,CB010,750000.0,servis,2026-02-13,25459
+VEH0084,mobil,Mitsubishi,Pajero Sport,2019,DK 8975 JR,matic,5,2400,hitam,CB007,550000.0,tersedia,2024-01-15,74989
+VEH0085,mobil,Toyota,Innova,2019,DK 8669 EQZ,matic,4,1000,hitam,CB001,450000.0,disewa,2022-06-16,79419
+VEH0086,motor,Honda,Beat,2026,DK 4740 ULJ,matic,1,175,hitam,CB012,95000.0,tersedia,2025-03-28,59405
+VEH0087,mobil,Toyota,Innova,2017,DK 3104 UE,matic,7,2400,merah,CB003,300000.0,servis,2022-07-03,81753
+VEH0088,mobil,Mitsubishi,Pajero Sport,2026,DK 5470 XSE,matic,7,2000,silver,CB011,450000.0,servis,2023-02-04,74772
+VEH0089,motor,Kawasaki,KLX 150,2016,DK 9845 RF,matic,2,175,hitam,CB004,75000.0,tersedia,2023-02-18,41629
+VEH0090,motor,Honda,Scoopy,2020,DK 2596 EE,manual,1,125,hitam,CB001,85000.0,tersedia,2022-01-17,56759
+VEH0091,motor,Kawasaki,W175,2023,DK 3365 AKM,matic,1,110,hitam,CB007,150000.0,disewa,2021-08-05,72652
+VEH0092,mobil,Daihatsu,Xenia,2026,DK 7563 PMC,matic,7,1300,hitam,CB006,450000.0,tersedia,2023-12-22,84852
+VEH0093,motor,Kawasaki,KLX 150,2026,DK 8383 DB,manual,1,150,putih,CB002,85000.0,disewa,2024-09-05,65889
+VEH0094,mobil,Toyota,Fortuner,2018,DK 1056 EL,matic,5,2400,hitam,CB007,550000.0,tersedia,2026-09-15,41221
+VEH0095,motor,Suzuki,Burgman,2026,DK 2354 KL,manual,2,250,silver,CB010,75000.0,tersedia,2024-05-11,54464
+VEH0096,mobil,Wuling,Air EV,2024,DK 4103 OJ,matic,4,1000,,CB004,350000.0,tersedia,2025-01-08,84023
+VEH0097,mobil,Daihatsu,Xenia,2025,DK 2207 GY,matic,7,2400,silver,CB005,250000.0,tersedia,2024-05-18,88177
+VEH0098,motor,Honda,ADV 160,2023,DK 8136 AH,matic,2,250,,CB011,95000.0,disewa,2026-11-27,15489
+VEH0099,motor,Kawasaki,W175,2021,DK 1005 OXW,matic,2,250,,CB002,85000.0,disewa,2022-02-18,7560
+VEH0100,motor,Suzuki,Burgman,2017,DK 2761 MZ,matic,2,250,abu-abu,CB002,95000.0,nonaktif,2023-05-22,59831
+VEH0101,motor,Yamaha,Mio,2019,DK 1170 YJW,matic,1,150,hitam,CB010,150000.0,nonaktif,2024-12-19,28854
+VEH0102,motor,Yamaha,XMAX,2023,DK 7137 BRO,matic,2,110,hitam,CB008,95000.0,disewa,2024-04-16,29082
+VEH0103,mobil,Toyota,Raize,2024,DK 7872 EU,matic,4,2000,merah,CB010,350000.0,servis,2022-03-08,36700
+VEH0104,motor,Kawasaki,KLX 150,2022,DK 5236 RA,matic,1,250,merah,CB010,150000.0,disewa,2023-08-18,47351
+VEH0105,motor,Honda,Vario 125,1995,DK 6510 NUI,matic,2,250,hitam,CB009,85000.0,servis,2022-06-12,23765
+VEH0106,mobil,Daihatsu,Terios,2024,DK 8317 AEF,matic,7,1000,merah,CB009,750000.0,disewa,2021-04-03,9480
+VEH0107,motor,Kawasaki,KLX 150,2024,DK 3612 FUB,manual,2,160,abu-abu,CB008,110000.0,tersedia,2023-07-06,19824
+VEH0108,motor,Yamaha,Aerox,2016,dk 1234 ab,manual,1,160,silver,CB001,95000.0,disewa,2021-03-01,25868
+VEH0109,motor,Suzuki,Nex II,2023,DK 3252 BX,matic,2,155,merah,CB010,110000.0,nonaktif,2023-11-24,27428
+VEH0110,mobil,Daihatsu,Sigra,2024,DK 4304 OJ,manual,6,2500,merah,CB004,,disewa,2026-09-07,89444
+VEH0111,mobil,Daihatsu,Ayla,2020,DK 9708 NCQ,matic,7,2400,hitam,CB012,300000.0,disewa,2021-10-14,68358
+VEH0112,motor,Honda,ADV 160,2019,DK 3447 VVO,manual,2,160,,CB004,75000.0,tersedia,2023-09-06,18518
+VEH0113,motor,Honda,Vario 125,2025,DK 8268 HE,matic,1,250,silver,CB011,150000.0,nonaktif,2023-12-28,45602
+VEH0114,motor,Yamaha,XMAX,2024,DK 2148 HO,manual,1,150,,CB004,110000.0,disewa,2024-04-25,61917
+VEH0115,motor,Suzuki,Address,2023,DK 9116 PW,matic,2,250,putih,CB009,110000.0,servis,2024-12-28,72964
+VEH0116,motor,Yamaha,Mio,2020,DK 7860 QS,matic,2,175,hitam,CB008,75000.0,tersedia,2021-07-23,34891
+VEH0117,mobil,Wuling,Air EV,2016,DK 7759 BT,matic,6,2000,abu-abu,CB004,350000.0,disewa,2021-02-22,66179
+VEH0118,mobil,Suzuki,XL7,2022,DK 1208 QN,manual,7,1800,biru,CB010,550000.0,disewa,2023-10-17,40769
+VEH0119,motor,Suzuki,Burgman,2023,DK 2350 GPU,matic,2,175,merah,CB008,125000.0,disewa,2023-08-24,57780
+VEH0120,motor,Honda,Vario 125,2017,DK 6107 DNG,matic,2,150,silver,CB011,95000.0,servis,2023-11-02,42242
+VEH0121,motor,Honda,PCX,2019,DK 4218 YRK,matic,2,150,biru,CB010,110000.0,disewa,2026-10-28,50450
+VEH0122,motor,Honda,Beat,2020,DK 5072 BZ,manual,2,110,putih,CB006,,disewa,2022-05-25,38226
+VEH0123,motor,Yamaha,Aerox,2022,DK 3056 VI,matic,2,110,,CB001,65000.0,disewa,2021-06-12,70359
+VEH0124,mobil,Honda,HR-V,2020,DK 2289 JJ,matic,6,1800,biru,CB002,750000.0,tersedia,2021-08-25,81858
+VEH0125,motor,Honda,Scoopy,2020,DK 8707 IM,manual,2,175,silver,CB002,110000.0,nonaktif,2021-07-14,27764
+VEH0126,motor,Kawasaki,KLX 150,2026,DK 6974 GDW,matic,1,125,putih,CB009,125000.0,servis,2021-05-05,55516
+VEH0127,motor,Honda,Scoopy,2022,DK 9276 TP,manual,1,175,putih,CB001,125000.0,servis,2024-12-04,33383
+VEH0128,motor,Yamaha,NMAX,2017,DK 4982 KN,matic,2,250,silver,CB007,125000.0,tersedia,2025-11-12,83103
+VEH0129,motor,Kawasaki,KLX 150,2016,DK 8850 SE,matic,1,155,putih,CB001,110000.0,disewa,2026-05-15,30317
+VEH0130,motor,Honda,ADV 160,2023,DK 7082 QJ,manual,2,110,biru,CB009,110000.0,nonaktif,2024-02-09,39529
+VEH0131,motor,Suzuki,Address,2017,DK 5986 LJP,matic,2,250,hitam,CB007,65000.0,disewa,2023-04-25,87027
+VEH0132,motor,Suzuki,Burgman,2019,DK 8695 MGR,matic,2,155,,CB004,150000.0,tersedia,2025-03-27,53650
+VEH0133,motor,Honda,Beat,2021,DK 1947 HZN,matic,2,250,hitam,CB001,85000.0,disewa,2025-10-18,79452
+VEH0134,motor,Suzuki,Nex II,2019,DK 5075 UB,matic,1,155,abu-abu,CB005,65000.0,disewa,2023-03-20,34625
+VEH0135,motor,Kawasaki,W175,1995,DK 9135 JN,matic,2,155,merah,CB010,75000.0,disewa,2023-03-15,87816
+VEH0136,mobil,Honda,Brio,1995,DK 6888 RN,matic,7,2400,abu-abu,CB003,950000.0,tersedia,2025-11-06,71432
+VEH0137,mobil,Toyota,Innova,2020,DK 1551 UKI,matic,7,1300,silver,CB008,450000.0,tersedia,2023-05-10,23972
+VEH0138,motor,Kawasaki,KLX 150,2023,DK 5918 BYV,matic,2,125,hitam,CB002,75000.0,disewa,2022-07-22,81960
+VEH0139,motor,Kawasaki,KLX 150,2023,DK 9214 VV,matic,1,110,merah,CB002,85000.0,disewa,2023-07-22,23745
+VEH0140,mobil,Honda,Brio,2020,DK 4244 NC,manual,6,1500,putih,CB002,300000.0,servis,2021-06-03,35337
+VEH0141,motor,Suzuki,Nex II,2016,DK 5503 UX,matic,2,160,abu-abu,CB010,95000.0,disewa,2025-08-17,7854
+VEH0142,motor,Suzuki,Nex II,2021,DK 8739 ULG,manual,1,250,,CB011,95000.0,servis,2023-10-21,73847
+VEH0143,mobil,Suzuki,Ignis,2026,DK 5922 AK,matic,4,1800,hitam,CB007,350000.0,nonaktif,2023-04-03,77944
+VEH0144,mobil,Toyota,Avanza,2022,DK 3715 FAY,manual,6,2400,,CB002,450000.0,servis,2025-07-15,78587
+VEH0145,motor,Suzuki,Burgman,2019,DK 2745 ZX,matic,1,155,,CB007,125000.0,tersedia,2021-08-16,34087
+VEH0146,mobil,Toyota,Raize,2023,DK 7932 ZH,matic,4,1200,abu-abu,CB002,300000.0,servis,2023-02-26,82583
+VEH0147,motor,Kawasaki,W175,2017,DK 1434 SJ,matic,1,125,hitam,CB008,110000.0,servis,2025-12-26,28607
+VEH0148,mobil,Wuling,Confero,2019,DK 5971 SEN,matic,4,1500,merah,CB010,950000.0,disewa,2026-09-27,73950
+VEH0149,motor,Kawasaki,W175,2017,DK 5480 UX,matic,1,175,hitam,CB004,85000.0,nonaktif,2021-07-01,78297
+VEH0150,motor,Honda,Vario 125,2022,DK 4079 TKK,matic,2,125,,CB012,65000.0,tersedia,2021-05-22,89657
+VEH0151,mobil,Honda,HR-V,2025,DK 6932 DVQ,matic,7,1200,merah,CB003,750000.0,nonaktif,2021-01-02,19560
+VEH0152,motor,Honda,ADV 160,2020,DK 9425 DC,matic,2,125,hitam,CB012,150000.0,disewa,2026-09-17,30325
+VEH0153,mobil,Wuling,Confero,2017,DK 5320 NMX,matic,5,1300,biru,CB001,400000.0,disewa,2024-06-11,14202
+VEH0154,motor,Yamaha,NMAX,2022,DK 2991 JQQ,matic,1,125,hitam,CB005,110000.0,disewa,2022-07-09,87285
+VEH0155,mobil,Mitsubishi,Xpander,2016,DK 3414 UR,matic,7,2500,biru,CB004,450000.0,disewa,2022-06-05,74947
+VEH0156,mobil,Daihatsu,Sigra,2025,DK 6257 YI,matic,7,1500,hitam,CB010,450000.0,servis,2023-05-22,37546
+VEH0157,motor,Honda,Vario 125,2016,DK 5218 PN,matic,1,150,,CB007,75000.0,nonaktif,2021-06-11,82834
+VEH0158,motor,Yamaha,XMAX,2021,DK 2605 AS,matic,1,160,biru,CB010,75000.0,nonaktif,2022-02-14,57014
+VEH0159,motor,Honda,Beat,2019,DK 8460 PJ,matic,2,150,silver,CB012,95000.0,servis,2021-10-21,38404
+VEH0160,mobil,Suzuki,XL7,2021,DK 8586 CEY,manual,7,1500,merah,CB007,350000.0,disewa,2022-01-26,57156
+VEH0161,motor,Yamaha,Mio,2018,,manual,2,160,,CB003,75000.0,disewa,2026-07-12,43090
+VEH0162,motor,Honda,ADV 160,2026,DK 8157 MS,matic,2,125,biru,CB002,85000.0,disewa,2024-06-03,47891
+VEH0163,motor,Honda,Vario 125,2024,DK 3111 LE,matic,2,160,hitam,CB005,125000.0,disewa,2024-01-15,36539
+VEH0164,mobil,Daihatsu,Terios,2021,DK 2879 TDY,matic,5,1800,putih,CB004,950000.0,nonaktif,2026-07-08,60872
+VEH0165,motor,Yamaha,NMAX,2017,DK 7382 LG,matic,2,150,hitam,CB001,85000.0,disewa,2025-05-10,48422
+VEH0166,motor,Yamaha,Fazzio,2016,DK 3123 CJI,matic,1,250,hitam,CB010,110000.0,tersedia,2025-12-14,30577
+VEH0167,mobil,Wuling,Air EV,2023,DK 8291 GXT,matic,6,1000,abu-abu,CB011,400000.0,nonaktif,2024-03-11,31014
+VEH0168,motor,Yamaha,Mio,2018,DK 8296 KF,matic,2,160,abu-abu,CB003,150000.0,tersedia,2025-01-08,52021
+VEH0169,motor,Kawasaki,KLX 150,2025,DK 7028 YTR,matic,1,250,merah,CB004,75000.0,tersedia,2023-12-26,58315
+VEH0170,motor,Yamaha,XMAX,2021,DK 7744 LG,manual,2,110,putih,CB008,150000.0,tersedia,2024-01-18,51746
+VEH0171,mobil,Honda,HR-V,2022,DK-INVALID,matic,5,1200,putih,CB012,400000.0,disewa,2026-09-21,72661
+VEH0172,mobil,Wuling,Air EV,2017,DK 6379 YXW,matic,5,2500,,CB011,950000.0,disewa,2025-09-22,24075
+VEH0173,motor,Kawasaki,KLX 150,2023,DK 4976 SX,matic,1,250,,CB007,110000.0,disewa,2024-10-10,85179
+VEH0174,motor,Kawasaki,W175,2016,DK 7602 TD,matic,1,150,silver,CB008,150000.0,servis,2026-04-10,51485
+VEH0175,mobil,Daihatsu,Terios,2023,DK 8031 NIN,matic,6,1500,,CB010,250000.0,servis,2024-11-26,54599
+VEH0176,mobil,Suzuki,Ignis,2026,DK 8629 CXQ,matic,7,1000,hitam,CB008,300000.0,disewa,2026-01-16,33562
+VEH0177,motor,Suzuki,Address,2025,DK 6571 YI,manual,2,125,merah,CB010,110000.0,disewa,2021-03-27,56457
+VEH0178,mobil,Toyota,Agya,2025,DK 1878 DD,matic,5,2500,,CB012,450000.0,tersedia,2023-07-26,9375
+VEH0179,motor,Honda,Beat,2023,DK 2206 KI,matic,2,110,silver,CB005,65000.0,tersedia,2023-08-26,25986
+VEH0180,mobil,Daihatsu,Sigra,2023,DK 7639 XE,manual,6,2400,biru,CB012,250000.0,disewa,2026-11-01,43802
+VEH0181,mobil,Honda,Mobilio,2018,DK 4477 LMM,matic,6,2000,abu-abu,CB007,250000.0,disewa,2022-11-05,30124
+VEH0182,motor,Yamaha,Aerox,2026,DK 7948 ER,matic,2,160,,CB003,125000.0,servis,2023-11-01,65019
+VEH0183,motor,Honda,Scoopy,2019,DK 4420 IAL,matic,1,125,merah,CB010,65000.0,tersedia,2024-03-24,36151
+VEH0184,mobil,Wuling,Air EV,2016,DK 4675 ME,matic,5,2400,hitam,CB006,300000.0,tersedia,2025-03-05,65725
+VEH0185,motor,Suzuki,Nex II,2018,DK 7557 DS,matic,1,250,hitam,CB001,110000.0,tersedia,2022-07-19,43159
+VEH0186,motor,Suzuki,Nex II,2016,DK 7989 LSG,matic,2,110,silver,CB011,150000.0,disewa,2023-08-07,66050
+VEH0187,motor,Honda,ADV 160,2023,DK 1866 CXN,matic,2,155,merah,CB008,95000.0,tersedia,2023-03-13,83477
+VEH0188,mobil,Wuling,Confero,2016,DK 4209 BNL,matic,7,1200,hitam,CB006,250000.0,tersedia,2025-01-26,89051
+VEH0189,mobil,Wuling,Air EV,2018,DK 3187 GJR,matic,5,2500,hitam,CB003,300000.0,tersedia,2025-10-03,77924
+VEH0190,motor,Honda,ADV 160,2018,DK 8856 QSB,matic,1,155,hitam,CB001,85000.0,servis,2022-04-14,80888
+VEH0191,mobil,Honda,BR-V,2017,DK 1008 RB,manual,6,1000,silver,CB001,300000.0,tersedia,2026-03-01,24476
+VEH0192,mobil,Daihatsu,Ayla,2025,DK 6971 GLS,manual,4,1200,silver,CB008,350000.0,disewa,2022-10-14,64153
+VEH0193,motor,Suzuki,Burgman,2022,DK 2851 UFH,manual,2,110,silver,CB005,65000.0,tersedia,2022-04-15,85295
+VEH0194,motor,Kawasaki,W175,2016,DK 6246 MCU,matic,2,175,hitam,CB009,150000.0,servis,2025-05-20,72660
+VEH0195,motor,Suzuki,Burgman,2016,DK 6824 GIO,matic,2,125,hitam,CB011,125000.0,disewa,2022-05-12,46594
+VEH0197,mobil,Daihatsu,Sigra,2026,DK 1141 WHV,matic,6,1300,,CB003,950000.0,tersedia,2021-12-20,13419
+VEH0198,motor,Suzuki,Nex II,2018,DK 5061 YMO,matic,1,155,,CB010,85000.0,disewa,2021-05-14,49033
+VEH0199,mobil,Daihatsu,Sigra,2023,DK 5803 IGL,matic,7,2400,putih,CB006,950000.0,disewa,2023-01-04,22851
+VEH0200,mobil,Toyota,Agya,2021,DK 2048 GX,matic,5,2400,hitam,CB011,950000.0,tersedia,2022-05-27,42531
+VEH0201,mobil,Suzuki,Ertiga,2018,DK 3167 WB,manual,7,2000,,CB012,750000.0,tersedia,2026-07-11,72955
+VEH0202,motor,Yamaha,XMAX,2019,DK 3887 BKQ,matic,1,125,,CB008,65000.0,servis,2024-04-28,22047
+VEH0203,mobil,Mitsubishi,Pajero Sport,2017,DK 5895 QNN,matic,7,1000,silver,CB006,750000.0,nonaktif,2023-12-27,73535
+VEH0204,motor,Yamaha,NMAX,2025,DK 6178 KXP,manual,2,175,merah,CB001,95000.0,tersedia,2025-03-23,42559
+VEH0205,mobil,Wuling,Air EV,2019,DK 3610 FL,matic,4,2500,hitam,CB012,350000.0,servis,2022-08-28,76452
+VEH0206,motor,Kawasaki,KLX 150,2019,DK 1103 LFG,matic,2,175,hitam,CB003,65000.0,nonaktif,2022-11-18,34080
+VEH0207,mobil,Wuling,Confero,2018,DK 3114 MSA,matic,6,1500,biru,CB004,750000.0,servis,2025-06-23,33616
+VEH0208,mobil,Daihatsu,Ayla,2020,DK 3674 BSD,matic,7,2000,abu-abu,CB012,250000.0,nonaktif,2025-10-24,34220
+VEH0209,mobil,Honda,Brio,2021,DK 7903 KQG,manual,7,2400,silver,CB010,300000.0,nonaktif,2025-01-10,41508
+VEH0210,motor,Yamaha,Aerox,2017,DK 3671 OIN,manual,1,175,,CB012,110000.0,tersedia,2021-11-28,26191
+VEH0211,motor,Suzuki,Address,2022,DK 6292 BD,matic,1,150,biru,CB001,95000.0,disewa,2025-09-01,36630
+VEH0212,motor,Yamaha,Aerox,2024,DK 1625 YJ,matic,1,155,,CB002,85000.0,servis,2022-06-13,21947
+VEH0213,motor,Suzuki,Nex II,2025,DK 8580 JMO,matic,2,160,silver,CB006,125000.0,servis,2021-06-11,36456
+VEH0214,motor,Suzuki,Burgman,2024,DK 6652 RD,matic,2,250,silver,CB004,65000.0,disewa,2021-08-22,89572
+VEH0215,motor,Honda,ADV 160,2021,DK 5839 IBF,manual,2,110,merah,CB008,150000.0,nonaktif,2026-07-25,39350
+VEH0216,motor,Honda,Beat,2017,DK 5661 ASP,matic,1,175,hitam,CB003,75000.0,disewa,2023-11-27,7890
+VEH0217,motor,Honda,Scoopy,dua ribu dua puluh,DK 2001 HV,manual,2,150,abu-abu,CB010,110000.0,tersedia,2022-11-08,47587
+VEH0218,mobil,Toyota,Innova,2023,DK 4311 PR,matic,6,1500,merah,CB002,550000.0,nonaktif,2024-09-14,43057
+VEH0219,motor,Honda,Beat,2020,DK 6002 EN,matic,1,125,putih,CB010,65000.0,tersedia,2024-11-14,52246
+VEH0220,mobil,Toyota,Fortuner,2021,DK 4389 LD,matic,5,1200,hitam,CB007,400000.0,nonaktif,2021-05-23,14070
+VEH0221,motor,Honda,ADV 160,2016,DK 1494 GF,matic,2,160,biru,CB006,85000.0,servis,2023-10-12,69630
+VEH0222,motor,Kawasaki,W175,2026,DK 3490 BJ,matic,1,250,putih,CB008,85000.0,nonaktif,2021-04-22,89212
+VEH0223,mobil,Toyota,Agya,2019,DK 7955 WAI,matic,5,1000,hitam,CB001,750000.0,tersedia,2024-07-22,22947
+VEH0224,motor,Suzuki,Burgman,2023,DK 5494 OF,matic,1,250,abu-abu,CB002,110000.0,disewa,2021-07-11,69345
+VEH0225,motor,Yamaha,Aerox,2025,DK 4055 NX,matic,1,150,merah,CB008,150000.0,disewa,2023-09-11,51670
+VEH0226,mobil,Suzuki,Ertiga,2022,DK 9890 OM,matic,5,1800,biru,CB008,400000.0,disewa,2022-09-01,58896
+VEH0227,mobil,Mitsubishi,Pajero Sport,2019,,matic,4,1800,silver,CB008,750000.0,disewa,2025-08-16,20968
+VEH0228,mobil,Honda,Brio,2020,DK 4509 XBO,matic,5,2500,abu-abu,CB012,300000.0,nonaktif,2021-04-13,26808
+VEH0229,mobil,Honda,BR-V,2024,DK 7222 YYZ,matic,5,1800,,CB004,750000.0,nonaktif,2021-05-26,40742
+VEH0230,motor,Kawasaki,W175,2017,DK 7777 DU,matic,1,110,hitam,CB002,65000.0,tersedia,2024-05-22,17974
+VEH0231,mobil,Suzuki,Ignis,2026,DK 8388 ZP,matic,4,2000,putih,CB011,550000.0,nonaktif,2026-06-02,14126
+VEH0232,mobil,Toyota,Innova,2023,DK 1555 RE,matic,6,1800,silver,CB008,400000.0,disewa,2026-10-11,21267
+VEH0233,motor,Kawasaki,W175,2017,DK 8798 VDI,matic,1,150,hitam,CB012,150000.0,tersedia,2024-12-23,89981
+VEH0234,mobil,Wuling,Confero,dua ribu dua puluh,DK 7705 OV,matic,5,1300,,CB002,550000.0,disewa,2021-11-22,11949
+VEH0235,mobil,Mitsubishi,Pajero Sport,2019,DK 5433 OCX,matic,7,2500,biru,CB001,300000.0,servis,2026-06-25,76017
+VEH0236,motor,Suzuki,Nex II,2019,DK 3269 XJQ,matic,1,160,,CB001,125000.0,tersedia,2021-06-17,13486
+VEH0237,mobil,Mitsubishi,Pajero Sport,2017,DK 2953 HK,manual,7,1000,putih,CB007,300000.0,tersedia,2025-09-08,52610
+VEH0238,motor,Suzuki,Burgman,2026,DK 5790 LBO,manual,2,125,merah,CB008,125000.0,servis,2022-03-11,25555
+VEH0239,motor,Yamaha,Aerox,2022,DK 7649 SDL,matic,1,155,biru,CB011,110000.0,tersedia,2022-10-21,65211
+VEH0240,motor,Honda,Vario 125,2025,DK 8323 VM,matic,2,125,hitam,CB001,65000.0,disewa,2026-07-25,81027
+VEH0241,mobil,Mitsubishi,Xpander,2023,DK 5988 WYE,matic,5,1800,hitam,CB012,750000.0,nonaktif,2023-11-28,49605
+VEH0242,mobil,Toyota,Fortuner,2025,DK 9165 PAX,matic,4,1300,silver,CB005,950000.0,disewa,2022-01-06,28534
+VEH0243,mobil,Suzuki,Ignis,2023,DK 4957 PS,matic,5,2000,abu-abu,CB004,550000.0,tersedia,2026-07-08,61712
+VEH0244,mobil,Honda,Brio,2026,DK 1405 SJ,matic,5,2000,biru,CB010,950000.0,nonaktif,2026-07-20,30444
+VEH0245,motor,Suzuki,Burgman,2018,DK 9147 ET,matic,1,125,hitam,CB004,,disewa,2022-12-16,11973
+VEH0246,mobil,Toyota,Innova,2019,DK 4221 QN,matic,6,1000,biru,CB004,400000.0,tersedia,2023-06-13,15812
+VEH0247,motor,Kawasaki,KLX 150,2026,DK 2862 YOK,matic,2,110,hitam,CB011,150000.0,servis,2023-12-12,23884
+VEH0248,motor,Yamaha,XMAX,2018,DK 8377 QZ,matic,2,110,silver,CB011,75000.0,tersedia,2022-05-24,73966
+VEH0249,motor,Kawasaki,KLX 150,2019,DK 2549 TVK,manual,2,110,silver,CB003,65000.0,tersedia,2026-11-24,56920
+VEH0250,mobil,Toyota,Raize,2022,DK 2533 VPN,matic,6,1500,silver,CB008,950000.0,disewa,2025-02-24,29274

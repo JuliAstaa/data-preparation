@@ -1,0 +1,14 @@
+﻿branch_id,nama_cabang,kota,alamat,latitude,longitude,status_cabang,tanggal_mulai_operasi,rating_google,jam_operasional
+CB001,Denpasar Renon,Denpasar,Jl. Tantular No. 18,-8.6714,115.2337,aktif,05-01-2021,4.6,08:00-21:00
+CB002,Kuta Sunset,Badung,Jl. Sunset Road No. 10,-8.7091,115.1744,aktif,2022-01-12,4.4,08:00-22:00
+CB003 ,Ubud Central,Gianyar,Jl. Monkey Forest No. 2,-8.5069,115.2625,aktif,06-20-2022,4.7,07:30-21:00
+CB004,Tabanan Kota,tabanan,Jl. Pahlawan No. 5,-8.5412,115.127,aktif,2023-02-15,4.1,08:00-20:00
+CB005,Sanur Beach,Denpasar,Jl. Danau Tamblingan No. 31,,115.2624,aktif,2022-11-03,4.5,07:00-22:00
+CB006,Canggu Batu Bolong,Badung,Jl. Pantai Batu Bolong No. 8,-8.65,999,aktif,2023-07-06,4.3,08:00-22:00
+CB007,Nusa Penida,Klungkung,Jl. Ped No. 14,-8.6745,115.541,aktif,2024-04-19,4.2,08:00-19:00
+CB008,Amlapura,Karangasem,Jl. Veteran No. 22,-8.4462,115.6126,Aktip,2024-10-01,4.0,08:00-20:00
+CB009,Bangli Kintamani,Bangli,Jl. Raya Kintamani No. 3,-8.2424,115.335,aktif,03-12-2025,6.1,08:00-18:00
+CB010,Singaraja Lovina,Singaraja,Jl. Lovina No. 7,-8.1614,115.0259,aktif,31/31/2025,4.1,08:00-20:00
+CB011,Mataram Lombok,Mataram,Jl. Pejanggik No. 9,-8.5833,116.1167,aktif,12-10-2025,4.0,08:00-21:00
+CB012,Surabaya Transit,Surabaya,Jl. Diponegoro No. 88,-7.2756,112.6426,nonaktif,2024-01-10,3.9,08:00-17:00
+CB002,Kuta Sunset Duplicate,Badung,Jl. Sunset Road No. 10,-8.7091,115.1744,aktif,2022-01-12,4.4,08:00-22:00
